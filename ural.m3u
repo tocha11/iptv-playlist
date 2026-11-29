@@ -3,7 +3,7 @@
 http://83.217.8.171:9001/1001/live.m3u8
 #EXTINF:-1 group-title=\"Эфирный\" tvg-name=\"2\",Россия 1 +2
 http://83.217.8.171:9002/1001/live.m3u8
-#EXTINF:-1 group-title=\"Эфирный\" tvg-name=\"<iptv>match-tv\",Матч!ТВ 
+#EXTINF:-1 group-title=\"Эфирный\" tvg-name=\"<iptv>match-tv\",Матч ТВ 
 http://83.217.8.171:9003/1001/live.m3u8
 #EXTINF:-1 group-title=\"Эфирный\" tvg-name=\"24\",НТВ +2
 http://83.217.8.171:9004/1001/live.m3u8
@@ -20,6 +20,8 @@ http://83.217.8.171:9009/1001/live.m3u8
 #EXTINF:-1 group-title=\"Эфирный\" tvg-name=\"<iptv>tvcentr-pl2\",ТВ Центр +2
 http://83.217.8.171:9010/1001/live.m3u8
 #EXTINF:-1 group-title=\"Эфирный\" tvg-name=\"103\",Рен ТВ +2
+#EXTINF:-1 tvg-logo="http://peers.tv/data/illustrations/ills/2017/08/01/101141/101141591.png" group-title="All", 8 канал Красноярский край
+http://cdn-01.bonus-tv.ru:80/8kanal/tracks-v1a1/index.m3u8
 http://83.217.8.171:9011/1001/live.m3u8
 #EXTINF:-1 group-title=\"Эфирный\" tvg-name=\"<iptv>spas-pl2\",Спас +2 
 http://83.217.8.171:9012/1001/live.m3u8
