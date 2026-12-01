@@ -3,15 +3,15 @@
 #EXTGRP:ФЕДЕРАЛЬНЫЕ
 #EXTINF:-1,Первый канал
 http://tv.ttk.mx:9000
-#EXTINF:-1,Россия 1
+#EXTINF:-1,Россия 
 http://tv.ttk.mx:9001
-#EXTINF:-1 tvg-name="Матч ТВ" epgid="!2060",Матч ТВ
+#EXTINF:-1 tvg-name="Матч ТВ" epgid="!2060",Матч!ТВ
 http://tv.ttk.mx:9002
 #EXTINF:-1,НТВ
 http://tv.ttk.mx:9003
 #EXTINF:-1 tvg-name="Пятый канал" epgid="!963",Пятый канал
 http://tv.ttk.mx:9004
-#EXTINF:-1 tvg-name="Россия Культура" epgid="!1139",Россия Культура
+#EXTINF:-1 tvg-name="Россия Культура" epgid="!1139",Россия К
 http://tv.ttk.mx:9005
 #EXTINF:-1,Россия 24
 http://tv.ttk.mx:9006
@@ -19,17 +19,17 @@ http://tv.ttk.mx:9006
 http://tv.ttk.mx:9007
 #EXTINF:-1 tvg-name="ОТР" epgid="!1670",ОТР
 http://tv.ttk.mx:9008
-#EXTINF:-1 tvg-name="ТВЦ" epgid="!1389",ТВЦ
+#EXTINF:-1 tvg-name="ТВЦ" epgid="!1389",ТВ Центр
 http://tv.ttk.mx:9009
-#EXTINF:-1 tvg-name="РЕН ТВ" epgid="!1158",РЕН ТВ
+#EXTINF:-1 tvg-name="РЕН ТВ" epgid="!1158",Рен ТВ
 http://tv.ttk.mx:9010
-#EXTINF:-1,Спас ТВ
+#EXTINF:-1,Спас 
 http://tv.ttk.mx:9011
 #EXTINF:-1 tvg-name="СТС" epgid="!1112",СТС
 http://tv.ttk.mx:9012
 #EXTINF:-1 tvg-name="Домашний" epgid="!1051",Домашний
 http://tv.ttk.mx:9013
-#EXTINF:-1 tvg-name="ТВ-3" epgid="!1383",ТВ-3
+#EXTINF:-1 tvg-name="ТВ-3" epgid="!1383",ТВ3
 http://tv.ttk.mx:9014
 #EXTINF:-1 tvg-name="Пятница" epgid="!1671",Пятница
 http://tv.ttk.mx:9015
@@ -87,7 +87,7 @@ http://tv.ttk.mx:9169
 http://tv.ttk.mx:9050
 #EXTINF:-1,Русский детектив
 http://tv.ttk.mx:9051
-#EXTINF:-1,Кино ТВ
+#EXTINF:-1,КиноТВ
 http://tv.ttk.mx:9046
 #EXTINF:-1,Кинопоказ
 http://tv.ttk.mx:9150
@@ -127,11 +127,11 @@ http://tv.ttk.mx:9199
 http://tv.ttk.mx:9155
 #EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/115.png",А2
 http://tv.ttk.mx:9156
-#EXTINF:-1,TV1000
+#EXTINF:-1,vijuTV1000
 http://tv.ttk.mx:9181
-#EXTINF:-1,TV1000 Action
+#EXTINF:-1,vijuTV1000 Action
 http://tv.ttk.mx:9182
-#EXTINF:-1,TV1000 Русское Кино
+#EXTINF:-1,vijuTV1000 Русское Кино
 http://tv.ttk.mx:9183
 #EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/25.png",НТВ-хит
 http://tv.ttk.mx:9173
