@@ -1,259 +1,337 @@
-#EXTM3U
-#EXTINF:-1,Первый Канал +4
-http://188.191.189.198:81/udp/239.192.10.23:1234
-#EXTINF:-1,Первый канал +4 HD
-http://188.191.189.198:81/udp/239.192.10.5:1234
-#EXTINF:-1,Россия 1 +4
-http://188.191.189.198:81/udp/239.192.10.85:1234
-#EXTINF:-1,Россия К +4
-http://188.191.189.198:81/udp/239.192.10.84:1234
-#EXTINF:-1,Россия 24 +4
-http://188.191.189.198:81/udp/239.192.10.81:1234
-#EXTINF:-1,Звезда +7
-http://188.191.189.198:81/udp/239.192.10.1:1234
-#EXTINF:-1,НТВ +4
-http://188.191.189.198:81/udp/239.192.10.2:1234
-#EXTINF:-1,RU.TV +4
-http://188.191.189.198:81/udp/239.192.10.4:1234
-#EXTINF:-1,Мир +4
-http://188.191.189.198:81/udp/239.192.10.7:1234
-#EXTINF:-1,РБК +4
-http://188.191.189.198:81/udp/239.192.10.9:1234
-#EXTINF:-1,ТВ3 +4
-http://188.191.189.198:81/udp/239.192.10.10:1234
-#EXTINF:-1,Карусель +4
-http://188.191.189.198:81/udp/239.192.10.11:1234
-#EXTINF:-1,Оружие +4
-http://188.191.189.198:81/udp/239.192.10.16:1234
-#EXTINF:-1,Рен ТВ +4
-http://188.191.189.198:81/udp/239.192.10.20:1234
-#EXTINF:-1,СТС +4
-http://188.191.189.198:81/udp/239.192.10.21:1234
-#EXTINF:-1,ОТР +4
-http://188.191.189.198:81/udp/239.192.10.24:1234
-#EXTINF:-1,Суббота! +7
-http://188.191.189.198:81/udp/239.192.10.32:1234
-#EXTINF:-1,BRIDGE Classic
-http://188.191.189.198:81/udp/239.192.10.36:1234
-#EXTINF:-1,Красная Линия +4
-http://188.191.189.198:81/udp/239.192.10.39:1234
-#EXTINF:-1,Драйв +4
-http://188.191.189.198:81/udp/239.192.10.40:1234
-#EXTINF:-1,Матч Страна +4
-http://188.191.189.198:81/udp/239.192.10.42:1234
-#EXTINF:-1,Вопросы Ответы +4
-http://188.191.189.198:81/udp/239.192.10.43:1234
-#EXTINF:-1,Ностальгия +4
-http://188.191.189.198:81/udp/239.192.10.53:1234
-#EXTINF:-1,Сапфир +4
-http://188.191.189.198:81/udp/239.192.10.56:1234
-#EXTINF:-1,Комедия +4
-http://188.191.189.198:81/udp/239.192.10.60:1234
-#EXTINF:-1,Океан +4
-http://188.191.189.198:81/udp/239.192.10.61:1234
-#EXTINF:-1,Любимое Кино
-http://188.191.189.198:81/udp/239.192.10.64:1234
-#EXTINF:-1,DOCUBOX
-http://188.191.189.198:81/udp/239.192.10.65:1234
-#EXTINF:-1,Феникс+Кино
-http://188.191.189.198:81/udp/239.192.10.66:1234
-#EXTINF:-1,Дикий
-http://188.191.189.198:81/udp/239.192.10.67:1234
-#EXTINF:-1,Plan_B
-http://188.191.189.198:81/udp/239.192.10.70:1234
-#EXTINF:-1,Мосфильм 
-http://188.191.189.198:81/udp/239.192.10.69:1234
-#EXTINF:-1,BABY TIME
-http://188.191.189.198:81/udp/239.192.10.72:1234
-#EXTINF:-1,Русский Роман
-http://188.191.189.198:81/udp/239.192.10.80:1234
-#EXTINF:-1,Матч!
-http://188.191.189.198:81/udp/239.192.10.82:1234
-#EXTINF:-1,Пятый Канал
-http://188.191.189.198:81/udp/239.192.10.83:1234
-#EXTINF:-1,Три Ангела
-http://188.191.189.198:81/udp/239.192.10.86:1234
-#EXTINF:-1,Timeless Dizi Channel
-http://188.191.189.198:81/udp/239.192.10.87:1234
-#EXTINF:-1,Беларусь 24
-http://188.191.189.198:81/udp/239.192.10.89:1234
-#EXTINF:-1,FTV HD
-http://188.191.189.198:81/udp/239.192.10.94:1234
-#EXTINF:-1,LEOMAX24
-http://188.191.189.198:81/udp/239.192.10.101:1234
-#EXTINF:-1,RTG TV
-http://188.191.189.198:81/udp/239.192.10.112:1234
-#EXTINF:-1,Матч Боец
-http://188.191.189.198:81/udp/239.192.10.116:1234
-#EXTINF:-1,Terra HD
-http://188.191.189.198:81/udp/239.192.10.121:1234
-#EXTINF:-1,ТНТ4 +7
-http://188.191.189.198:81/udp/239.192.10.122:1234
-#EXTINF:-1,Че! +7
-http://188.191.189.198:81/udp/239.192.10.133:1234
-#EXTINF:-1,Телеканал Футбол
-http://188.191.189.198:81/udp/239.192.10.134:1234
-#EXTINF:-1,CTC love +4
-http://188.191.189.198:81/udp/239.192.10.140:1234
-#EXTINF:-1,Шансон ТВ
-http://188.191.189.198:81/udp/239.192.10.141:1234
-#EXTINF:-1,Домашний
-http://188.191.189.198:81/udp/239.192.10.142:1234
-#EXTINF:-1,Bridge Русский Хит
-http://188.191.189.198:81/udp/239.192.10.150:1234
-#EXTINF:-1,Солнце +7
-http://188.191.189.198:81/udp/239.192.10.154:1234
-#EXTINF:-1,Губерния
-http://188.191.189.198:81/udp/239.192.10.165:1234
-#EXTINF:-1,Mama
-http://188.191.189.198:81/udp/239.192.10.166:1234
-#EXTINF:-1,BRIDGE Шлягер
-http://188.191.189.198:81/udp/239.192.10.167:1234
-#EXTINF:-1,Bridge TV HITS
-http://188.191.189.198:81/udp/239.192.10.27:1234
-#EXTINF:-1,Охота и Рыбалка
-http://188.191.189.198:81/udp/239.192.10.41:1234
-#EXTINF:-1,Живи!
-http://188.191.189.198:81/udp/239.192.10.25:1234
-#EXTINF:-1,Радио
-http://188.191.189.198:81/udp/239.192.10.28:1234
-#EXTINF:-1,Сарафан
-http://188.191.189.198:81/udp/239.192.10.30:1234
-#EXTINF:-1,Ретро
-http://188.191.189.198:81/udp/239.192.10.44:1234
-#EXTINF:-1,Анекдот ТВ
-http://188.191.189.198:81/udp/239.192.10.54:1234
-#EXTINF:-1,Extreme Sport
-http://188.191.189.198:81/udp/239.192.10.57:1234
-#EXTINF:-1,E-TV
-http://188.191.189.198:81/udp/239.192.10.59:1234
-#EXTINF:-1,Дорама
-http://188.191.189.198:81/udp/239.192.10.92:1234
-#EXTINF:-1,Travel+Adventure HD
-http://188.191.189.198:81/udp/239.192.10.107:1234
-#EXTINF:-1,Матч! Игра
-http://188.191.189.198:81/udp/239.192.10.117:1234
-#EXTINF:-1,Наша Тема
-http://188.191.189.198:81/udp/239.192.10.124:1234
-#EXTINF:-1,Shop & Show
-http://188.191.189.198:81/udp/239.192.10.130:1234
-#EXTINF:-1,Индия
-http://188.191.189.198:81/udp/239.192.10.131:1234
-#EXTINF:-1,Bridge TV
-http://188.191.189.198:81/udp/239.192.10.132:1234
-#EXTINF:-1,Спас
-http://188.191.189.198:81/udp/239.192.10.6:1234
-#EXTINF:-1,Мир 24 
-http://188.191.189.198:81/udp/239.192.10.8:1234
-#EXTINF:-1,Пятница!
-http://188.191.189.198:81/udp/239.192.10.14:1234
-#EXTINF:-1,Радио
-http://188.191.189.198:81/udp/239.192.10.17:1234
-#EXTINF:-1,Театр
-http://188.191.189.198:81/udp/239.192.10.18:1234
-#EXTINF:-1,Еврокино
-http://188.191.189.198:81/udp/239.192.10.19:1234
-#EXTINF:-1,8 Канал
-http://188.191.189.198:81/udp/239.192.10.22:1234
-#EXTINF:-1,Cinema
-http://188.191.189.198:81/udp/239.192.10.26:1234
-#EXTINF:-1,Радио
-http://188.191.189.198:81/udp/239.192.10.29:1234
-#EXTINF:-1,Kinosat
-http://188.191.189.198:81/udp/239.192.10.33:1234
-#EXTINF:-1,JWL
-http://188.191.189.198:81/udp/239.192.10.35:1234
-#EXTINF:-1,Психология
-http://188.191.189.198:81/udp/239.192.10.48:1234
+﻿#EXTM3U url-tvg="http://www.teleguide.info/download/new3/jtv.zip" deinterlace=1  tvg-logo="http://46.151.151.245/logo/%name%.png"
+
+#EXTGRP:ФЕДЕРАЛЬНЫЕ
+#EXTINF:-1,Первый канал
+http://tv.ttk.mx:9000
+#EXTINF:-1,Россия 1
+http://tv.ttk.mx:9001
+#EXTINF:-1 tvg-name="Матч ТВ" epgid="!2060",Матч ТВ
+http://tv.ttk.mx:9002
+#EXTINF:-1,НТВ
+http://tv.ttk.mx:9003
+#EXTINF:-1 tvg-name="Пятый канал" epgid="!963",Пятый канал
+http://tv.ttk.mx:9004
+#EXTINF:-1 tvg-name="Россия Культура" epgid="!1139",Россия Культура
+http://tv.ttk.mx:9005
+#EXTINF:-1,Россия 24
+http://tv.ttk.mx:9006
+#EXTINF:-1 tvg-name="Карусель" epgid="!1162",Карусель
+http://tv.ttk.mx:9007
+#EXTINF:-1 tvg-name="ОТР" epgid="!1670",ОТР
+http://tv.ttk.mx:9008
+#EXTINF:-1 tvg-name="ТВЦ" epgid="!1389",ТВЦ
+http://tv.ttk.mx:9009
+#EXTINF:-1 tvg-name="РЕН ТВ" epgid="!1158",РЕН ТВ
+http://tv.ttk.mx:9010
+#EXTINF:-1,Спас ТВ
+http://tv.ttk.mx:9011
+#EXTINF:-1 tvg-name="СТС" epgid="!1112",СТС
+http://tv.ttk.mx:9012
+#EXTINF:-1 tvg-name="Домашний" epgid="!1051",Домашний
+http://tv.ttk.mx:9013
+#EXTINF:-1 tvg-name="ТВ-3" epgid="!1383",ТВ-3
+http://tv.ttk.mx:9014
+#EXTINF:-1 tvg-name="Пятница" epgid="!1671",Пятница
+http://tv.ttk.mx:9015
+#EXTINF:-1,Звезда
+http://tv.ttk.mx:9016
+#EXTINF:-1 tvg-name="Мир" epgid="!717",Мир
+http://tv.ttk.mx:9017
 #EXTINF:-1,ТНТ
-http://188.191.189.198:81/udp/239.192.10.3:1234
-#EXTINF:-1,Старт ТВ viр-tv.org.uа
-http://188.191.189.198:81/udp/239.192.10.38:1234
+http://tv.ttk.mx:9018
+#EXTINF:-1,Муз-ТВ
+http://tv.ttk.mx:9019
+
+
+#EXTGRP:РЕГИОНАЛЬНЫЕ
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/21.png", Крым 24
+http://tv.ttk.mx:9024
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/22.png",Крым 1
+http://tv.ttk.mx:9132
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/евпатория-300x284.png",Евпатория 24
+http://tv.ttk.mx:9177
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/555.png",555 Алушта
+http://tv.ttk.mx:9148
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/23.png",Миллет
+http://tv.ttk.mx:9021
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/симф.png",Симферополь 24
+http://tv.ttk.mx:9180
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/легендарный.png",Легендарный 24
+http://tv.ttk.mx:9179
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/твч.png",ТВ Черноморское
+http://tv.ttk.mx:9175
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2026/04/крым.png",Крым гостеприимный
+http://tv.ttk.mx:9204
+
+
+
+
+#EXTGRP:ДЕТСКИЕ
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/48.png",Уникум
+http://tv.ttk.mx:9026
+#EXTINF:-1,Мульт
+http://tv.ttk.mx:9054
+#EXTINF:-1,Детский мир
+http://tv.ttk.mx:9063
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/50.png",Мульт и музыка
+http://tv.ttk.mx:9045
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/изображение_viber_2021-12-17_18-19-05-895.png",Viasat DaVinci
+http://tv.ttk.mx:9188
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/супергерои100х100-1.png",Супергерои
+http://tv.ttk.mx:9194
+
+#EXTGRP:КИНО
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/42.png",Мосфильм. Золотая коллекция
+http://tv.ttk.mx:9169
+#EXTINF:-1,Комедия
+http://tv.ttk.mx:9050
+#EXTINF:-1,Русский детектив
+http://tv.ttk.mx:9051
+#EXTINF:-1,Кино ТВ
+http://tv.ttk.mx:9046
+#EXTINF:-1,Кинопоказ
+http://tv.ttk.mx:9150
+#EXTINF:-1,Русский иллюзион
+http://tv.ttk.mx:9027
+#EXTINF:-1,Иллюзион+
+http://tv.ttk.mx:9028
+#EXTINF:-1,Еврокино
+http://tv.ttk.mx:9030
+#EXTINF:-1,Русский бестселлер
+http://tv.ttk.mx:9043
+#EXTINF:-1,Русский роман
+http://tv.ttk.mx:9042
+#EXTINF:-1,Настоящее страшное телевидение
+http://tv.ttk.mx:9057
+#EXTINF:-1,TV XXI
+http://tv.ttk.mx:9067
+#EXTINF:-1,Cinema
+http://tv.ttk.mx:9053
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/35.png",Победа
+http://tv.ttk.mx:9149
+#EXTINF:-1,Киносемья
+http://tv.ttk.mx:9161
+#EXTINF:-1,Кинопремьера
+http://tv.ttk.mx:9162
+#EXTINF:-1,Кинохит
+http://tv.ttk.mx:9163
+#EXTINF:-1,Киносвидание
+http://tv.ttk.mx:9164
+#EXTINF:-1,Мужское кино
+http://tv.ttk.mx:9165
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/киноужас100х100-2-1.png",Киноужас
+http://tv.ttk.mx:9193
+#EXTINF:-1,Киномикс
+http://tv.ttk.mx:9199
+#EXTINF:-1,А1
+http://tv.ttk.mx:9155
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/115.png",А2
+http://tv.ttk.mx:9156
+#EXTINF:-1,TV1000
+http://tv.ttk.mx:9181
+#EXTINF:-1,TV1000 Action
+http://tv.ttk.mx:9182
+#EXTINF:-1,TV1000 Русское Кино
+http://tv.ttk.mx:9183
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/25.png",НТВ-хит
+http://tv.ttk.mx:9173
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/29-1.png",Театр
+http://tv.ttk.mx:9061
+
+
+
+#EXTGRP:МУЗЫКА
+#EXTINF:-1,RU.TV
+http://tv.ttk.mx:9089
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/79.png",ТНТ-Музыка
+http://tv.ttk.mx:9023
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/75.png",О!2
+http://tv.ttk.mx:9059
+#EXTINF:-1,Шансон
+http://tv.ttk.mx:9062
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/80.png",Восток ТВ
+http://tv.ttk.mx:9064
+
+
+
+#EXTGRP:ХОББИ, НОВОСТИ
+#EXTINF:-1,Viasat Nature
+http://tv.ttk.mx:9186
+#EXTINF:-1,Viasat History
+http://tv.ttk.mx:9185
+#EXTINF:-1,Viasat Explorer
+http://tv.ttk.mx:9184
+#EXTINF:-1,ShoppingLive
+http://tv.ttk.mx:9132
+#EXTINF:-1,Охота и рыбалка
+http://tv.ttk.mx:9034
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/58.png",Зоо Парк
+http://tv.ttk.mx:9029
+#EXTINF:-1,Домашние животные
+http://tv.ttk.mx:9035
+#EXTINF:-1,Авто 24
+http://tv.ttk.mx:9031
+#EXTINF:-1,Драйв
+http://tv.ttk.mx:9039
+#EXTINF:-1,Ретро
+http://tv.ttk.mx:9032
+#EXTINF:-1,Психология 21
+http://tv.ttk.mx:9033
 #EXTINF:-1,Здоровое ТВ
-http://188.191.189.198:81/udp/239.192.10.45:1234
-#EXTINF:-1,Усадьба
-http://188.191.189.198:81/udp/239.192.10.46:1234
-#EXTINF:-1,Домашние Животные
-http://188.191.189.198:81/udp/239.192.10.47:1234
-#EXTINF:-1,Galaxy
-http://188.191.189.198:81/udp/239.192.10.58:1234
-#EXTINF:-1,Муз ТВ
-http://188.191.189.198:81/udp/239.192.10.13:1234
-#EXTINF:-1,КХЛ
-http://188.191.189.198:81/udp/239.192.10.52:1234
-#EXTINF:-1,Домашний Магазин
-http://188.191.189.198:81/udp/239.192.10.37:1234
-#EXTINF:-1,360 Новости
-http://188.191.189.198:81/udp/239.192.10.50:1234
-#EXTINF:-1,ЛДПР ТВ
-http://188.191.189.198:81/udp/239.192.10.88:1234
-#EXTINF:-1,MUSIC BOX RU
-http://188.191.189.198:81/udp/239.192.10.91:1234
-#EXTINF:-1,Mир 24 HD
-http://188.191.189.198:81/udp/239.192.10.99:1234
-#EXTINF:-1,КИНОСЕМЬЯ
-http://188.191.189.198:81/udp/239.192.10.110:1234
-#EXTINF:-1,Камера HD
-http://188.191.189.198:81/udp/239.192.10.135:1234
-#EXTINF:-1,Ю +7
-http://188.191.189.198:81/udp/239.192.10.145:1234
-#EXTINF:-1,RTG HD
-http://188.191.189.198:81/udp/239.192.10.149:1234
-#EXTINF:-1,Techno 24
-http://188.191.189.198:81/udp/239.192.10.160:1234
-#EXTINF:-1,НСТ
-http://188.191.189.198:81/udp/239.192.10.161:1234
-#EXTINF:-1,.Sci-Fi
-http://188.191.189.198:81/udp/239.192.10.169:1234
-#EXTINF:-1,2X2 +7
-http://188.191.189.198:81/udp/239.192.10.15:1234
-#EXTINF:-1,Конный Мир
-http://188.191.189.198:81/udp/239.192.10.62:1234
-#EXTINF:-1,ТБН
-http://188.191.189.198:81/udp/239.192.10.63:1234
-#EXTINF:-1,Уникум
-http://188.191.189.198:81/udp/239.192.10.71:1234
-#EXTINF:-1,.Red
-http://188.191.189.198:81/udp/239.192.10.75:1234
-#EXTINF:-1,BRIDGE ФРЭШ
-http://188.191.189.198:81/udp/239.192.10.12:1234
-#EXTINF:-1,АВТО24
-http://188.191.189.198:81/udp/239.192.10.102:1234
-#EXTINF:-1,Телеканал 360
-http://188.191.189.198:81/udp/239.192.10.103:1234
+http://tv.ttk.mx:9036
+#EXTINF:-1,Вопросы и ответы
+http://tv.ttk.mx:9038
 #EXTINF:-1,Наука 2.0
-http://188.191.189.198:81/udp/239.192.10.104:1234
-#EXTINF:-1,КИНОКОМЕДИЯ
-http://188.191.189.198:81/udp/239.192.10.108:1234
-#EXTINF:-1,Кухня ТВ
-http://188.191.189.198:81/udp/239.192.10.109:1234
-#EXTINF:-1,Камера HD
-http://188.191.189.198:81/udp/239.192.10.136:1234
-#EXTINF:-1,Камера HD
-http://188.191.189.198:81/udp/239.192.10.137:1234
-#EXTINF:-1,ТВ Центр
-http://188.191.189.198:81/udp/239.192.10.143:1234
-#EXTINF:-1,Мужской +5
-http://188.191.189.198:81/udp/239.192.10.147:1234
+http://tv.ttk.mx:9041
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/изображение_viber_2021-12-17_18-24-29-964.png",Звезда плюс
+http://tv.ttk.mx:9192
+#EXTINF:-1,История
+http://tv.ttk.mx:9048
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/117.png",Ратник
+http://tv.ttk.mx:9106
+#EXTINF:-1,Мама
+http://tv.ttk.mx:9055
+#EXTINF:-1,Техно 24
+http://tv.ttk.mx:9056
+
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/59.png",Тайны галактики
+http://tv.ttk.mx:9071
 #EXTINF:-1,Загородная жизнь
-http://188.191.189.198:81/udp/239.192.10.148:1234
-#EXTINF:-1,ТНТ Мusic
-http://188.191.189.198:81/udp/239.192.10.151:1234
-#EXTINF:-1,Доктор
-http://188.191.189.198:81/udp/239.192.10.153:1234
-#EXTINF:-1,Центральное ТВ
-http://188.191.189.198:81/udp/239.192.10.155:1234
-#EXTINF:-1,Матч Арена
-http://188.191.189.198:81/udp/239.192.10.115:1234
-#EXTINF:-1,Мультиландия
-http://188.191.189.198:81/udp/239.192.10.100:1234
-#EXTINF:-1,Кино Мульт
-http://188.191.189.198:81/udp/239.192.10.68:1234
-#EXTINF:-1,BRIDGE ROCK
-http://188.191.189.198:81/udp/239.192.10.113:1234
-#EXTINF:-1,Кино 24
-http://188.191.189.198:81/udp/239.192.10.105:1234
-#EXTINF:-1,Мир Сериала
-http://188.191.189.198:81/udp/239.192.10.106:1234
-#EXTINF:-1,НВВ
-http://188.191.189.198:81/udp/239.192.10.49:1234  
+http://tv.ttk.mx:9157
+#EXTINF:-1,Усадьба ТВ
+http://tv.ttk.mx:9037
+#EXTINF:-1,Моя планета
+http://tv.ttk.mx:9040
+#EXTINF:-1,Беларусь 24
+http://tv.ttk.mx:9090
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/109.png",Белрос
+http://tv.ttk.mx:9139
+#EXTINF:-1,Москва Доверие
+http://tv.ttk.mx:9091
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/89.png",Большая Азия
+http://tv.ttk.mx:9146
+#EXTINF:-1,Москва-24
+http://tv.ttk.mx:9097
+#EXTINF:-1,ЛДПР-ТВ
+http://tv.ttk.mx:9101
+#EXTINF:-1,ВМЕСТЕ.РФ
+http://tv.ttk.mx:9103
+#EXTINF:-1,Красная линия
+http://tv.ttk.mx:9102
+#EXTINF:-1,Ностальгия
+http://tv.ttk.mx:9195
+#EXTINF:-1,Сарафан
+http://tv.ttk.mx:9044
+#EXTINF:-1,Ю
+http://tv.ttk.mx:9072
+#EXTINF:-1,СТС Love
+http://tv.ttk.mx:9104
+#EXTINF:-1,ТНТ4
+http://tv.ttk.mx:9098
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/5-1.png",Суббота
+http://tv.ttk.mx:9105
+#EXTINF:-1,Че
+http://tv.ttk.mx:9141
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/62.png",Точка отрыва
+http://tv.ttk.mx:9151
+#EXTINF:-1,Точка ТВ
+http://tv.ttk.mx:9073
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/360.png",Подмосковье 360
+http://tv.ttk.mx:9052
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/88.png",Мир24
+http://tv.ttk.mx:9025
+#EXTINF:-1,РБК
+http://tv.ttk.mx:9096
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/108.png",Канал 8
+http://tv.ttk.mx:9134
+#EXTINF:-1,Russia Today 
+http://tv.ttk.mx:9130
+#EXTINF:-1,7 ТВ
+http://tv.ttk.mx:9172
+#EXTINF:-1,Открытый мир
+http://tv.ttk.mx:9191
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/kalei.png",Калейдоскоп
+http://tv.ttk.mx:9076
+
+
+#EXTGRP:СПОРТ
+#EXTINF:-1,Боец
+http://tv.ttk.mx:9107
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/мма100х100-1.png",ММА
+http://tv.ttk.mx:9196
+#EXTINF:-1,Футбол
+http://tv.ttk.mx:9065
+#EXTINF:-1,Матч ИГРА
+http://tv.ttk.mx:9152
+#EXTINF:-1,Матч АРЕНА
+http://tv.ttk.mx:9153
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/79-1.png",Матч СТРАНА
+http://tv.ttk.mx:9154
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/119.png",Матч футбол1 SD
+http://tv.ttk.mx:9108
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/120.png",Матч футбол2 SD
+http://tv.ttk.mx:9111
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/121.png",Матч футбол3 SD
+http://tv.ttk.mx:9112
+#EXTINF:-1,Viasat Sport
+http://tv.ttk.mx:9187
+
+
+
+
+
+
+
+
+#EXTGRP:HD
+#EXTINF:-1,Первый Крымский HD
+http://tv.ttk.mx:9020
+#EXTINF:-1,Первый HD
+http://tv.ttk.mx:9093
+#EXTINF:-1,Россия-1 HD
+http://tv.ttk.mx:9075
+#EXTINF:-1,Матч ТВ HD
+http://tv.ttk.mx:9094
+#EXTINF:-1,НТВ HD
+http://tv.ttk.mx:9127
+#EXTINF:-1,ТНТ HD
+http://tv.ttk.mx:9128
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/360.png",360 HD
+http://tv.ttk.mx:9088
+#EXTINF:-1,Русский экстрим HD
+http://tv.ttk.mx:9095
+#EXTINF:-1,Мульт HD
+http://tv.ttk.mx:9086
+#EXTINF:-1,Кино ТВ HD
+http://tv.ttk.mx:9113
+#EXTINF:-1,Русский роман HD
+http://tv.ttk.mx:9085
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/90.png",Живая природа HD
+http://tv.ttk.mx:9066
+#EXTINF:-1,Планета HD
+http://tv.ttk.mx:9087
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/101.png",РТ ДОК HD
+http://tv.ttk.mx:9100
+#EXTINF:-1,МИР HD
+http://tv.ttk.mx:9140
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/119.png",Матч футбол1 HD
+http://tv.ttk.mx:9114
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/120.png",Матч футбол2 HD
+http://tv.ttk.mx:9115
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/121.png",Матч футбол3 HD
+http://tv.ttk.mx:9116
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/81.png",Матч Премьер
+http://tv.ttk.mx:10000
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2026/05/turistx100.png", Глазами Туриста HD
+http://46.151.151.250:9117
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2026/05/turistx100.png",Глазами Туриста 4k
+http://46.151.151.250:9120
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2026/05/activex100.png",Живи Активно HD
+http://46.151.151.250:9060
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2026/05/sumikox100.png", Сумико HD
+http://46.151.151.250:9133
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2026/05/homex100.png", Home 4K
+http://46.151.151.250:9197
+
+
+
