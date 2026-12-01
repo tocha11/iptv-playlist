@@ -127,11 +127,11 @@ http://tv.ttk.mx:9199
 http://tv.ttk.mx:9155
 #EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/115.png",А2
 http://tv.ttk.mx:9156
-#EXTINF:-1,vijuTV1000
+#EXTINF:-1,ViasatTV1000
 http://tv.ttk.mx:9181
-#EXTINF:-1,vijuTV1000 Action
+#EXTINF:-1,ViasatTV1000 Action
 http://tv.ttk.mx:9182
-#EXTINF:-1,vijuTV1000 Русское Кино
+#EXTINF:-1,ViasatTV1000 Русское Кино
 http://tv.ttk.mx:9183
 #EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/25.png",НТВ-хит
 http://tv.ttk.mx:9173
