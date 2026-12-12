@@ -3,7 +3,7 @@
 #EXTGRP:ФЕДЕРАЛЬНЫЕ
 #EXTINF:-1,Первый канал
 http://tv.ttk.mx:9000
-#EXTINF:-1,Россия 
+#EXTINF:-1,Россия 1
 http://tv.ttk.mx:9001
 #EXTINF:-1 tvg-name="Матч ТВ" epgid="!2060",Матч!ТВ
 http://tv.ttk.mx:9002

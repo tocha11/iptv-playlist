@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 ,Первый канал
 http://185.229.235.30:8005/udp/225.15.3.160:2345
-#EXTINF:-1 ,Россия 
+#EXTINF:-1 ,Россия 1
 http://185.229.235.30:8005/udp/225.15.3.198:2345
 #EXTINF:-1 ,Россия 24
 http://185.229.235.30:8005/udp/225.15.3.199:2345
@@ -36,7 +36,7 @@ http://185.229.235.30:8005/udp/225.15.3.224:2345
 
 #EXTINF:-1 ,Первый канал
 http://31.131.141.195:8000/play/1010/index.m3u8
-#EXTINF:-1 ,Россия 
+#EXTINF:-1 ,Россия 1
 http://31.131.141.195:8000/play/1020/index.m3u8
 #EXTINF:-1 ,Матч!
 http://31.131.141.195:8000/play/1030/index.m3u8
@@ -112,7 +112,7 @@ http://213.91.179.28:8000/play/a07g
 
 #EXTINF:-1 ,Первый канал
 http://185.229.235.30:8005/udp/225.15.3.160:2345
-#EXTINF:-1 ,Россия 
+#EXTINF:-1 ,Россия 1
 http://185.229.235.30:8005/udp/225.15.3.198:2345
 #EXTINF:-1 ,Россия 24
 http://185.229.235.30:8005/udp/225.15.3.199:2345
@@ -145,973 +145,551 @@ http://185.229.235.30:8005/udp/225.15.3.130:2345
 #EXTINF:-1 ,365
 http://185.229.235.30:8005/udp/225.15.3.224:2345
 
-#EXTINF:-1 group-title="Ott Club+Реклама",Приключения HD
-http://stream.mcquack.net/198/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",National Geographic HD
-http://stream.mcquack.net/116/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Nat Geo Wild HD
-http://stream.mcquack.net/149/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Discovery Channel HD
-http://stream.mcquack.net/177/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Investigation Discovery HD
-http://stream.mcquack.net/205/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Travel Channel HD
-http://stream.mcquack.net/231/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Travel XP HD
-http://stream.mcquack.net/451/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",The Explorers
-http://stream.mcquack.net/450/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Insight TV HD
-http://stream.mcquack.net/361/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Масон ТВ
-http://stream.mcquack.net/346/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Наука
-http://stream.mcquack.net/403/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Фауна
-http://stream.mcquack.net/401/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Соль
-http://stream.mcquack.net/398/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",One Planet HD
-http://stream.mcquack.net/448/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Animal Planet HD
-http://stream.mcquack.net/114/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Моя стихия
-http://stream.mcquack.net/141/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Трофей
-http://stream.mcquack.net/357/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",В мире животных
-http://stream.mcquack.net/241/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Світ навиворіт+ HD
-http://stream.mcquack.net/49/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Загублений світ+ HD
-http://stream.mcquack.net/223/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",36.6 HD
-http://stream.mcquack.net/331/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Дім HD
-http://stream.mcquack.net/383/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Зоосвіт
-http://stream.mcquack.net/460/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Nature Relaxation 
-http://stream.mcquack.net/459/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",TLC
-http://stream.mcquack.net/168/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Cinema 
-http://stream.mcquack.net/62/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Кинопоказ
-http://stream.mcquack.net/64/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Комедийное HD
-http://stream.mcquack.net/74/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Хит HD
-http://stream.mcquack.net/363/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Блокбастер HD
-http://stream.mcquack.net/364/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Дорама HD
-http://stream.mcquack.net/412/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Kinosweet
-http://stream.mcquack.net/447/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Kinowood HD
-http://stream.mcquack.net/446/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Enter-фильм
-http://stream.mcquack.net/322/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",ATR HD
-http://stream.mcquack.net/244/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Film.Ua Drama HD
-http://stream.mcquack.net/273/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",4ever Drama HD
-http://stream.mcquack.net/260/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",4ever Theater HD
-http://stream.mcquack.net/259/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",4ever Cinema HD
-http://stream.mcquack.net/258/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",4ever Music HD
-http://stream.mcquack.net/257/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",KinoLiving HD
-http://stream.mcquack.net/445/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",2x2
-http://stream.mcquack.net/187/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Hollywood HD
-http://stream.mcquack.net/268/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fan HD
-http://stream.mcquack.net/420/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Кино ТВ
-http://stream.mcquack.net/221/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Amedia 1
-http://stream.mcquack.net/117/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Amedia Premium 
-http://stream.mcquack.net/151/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Amedia Hit
-http://stream.mcquack.net/162/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Капитан фантастика 
-http://stream.mcquack.net/144/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",.red
-http://stream.mcquack.net/69/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",.Black 
-http://stream.mcquack.net/263/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",.Sci-Fi
-http://stream.mcquack.net/180/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",KINOGRANDE HD
-http://stream.mcquack.net/456/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Шокирующее HD
-http://stream.mcquack.net/75/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fresh Thriller
-http://stream.mcquack.net/434/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fresh Romantic
-http://stream.mcquack.net/433/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fresh Adventure
-http://stream.mcquack.net/432/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fresh Horror
-http://stream.mcquack.net/431/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fresh Series
-http://stream.mcquack.net/430/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fresh Fantastic
-http://stream.mcquack.net/429/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fresh VHS
-http://stream.mcquack.net/428/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fresh Family
-http://stream.mcquack.net/427/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fresh Comedy
-http://stream.mcquack.net/426/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fresh Kids
-http://stream.mcquack.net/425/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fresh Premiere
-http://stream.mcquack.net/424/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fresh Cinema
-http://stream.mcquack.net/423/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Fresh Rating
-http://stream.mcquack.net/422/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",CineMan HD
-http://stream.mcquack.net/349/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Cineman Premium HD
-http://stream.mcquack.net/470/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Cineman Катастрофы HD
-http://stream.mcquack.net/471/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",CineMan Top HD
-http://stream.mcquack.net/350/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Cineman Мелодрама HD
-http://stream.mcquack.net/472/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",CineMan Action HD
-http://stream.mcquack.net/351/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",CineMan Thriller HD
-http://stream.mcquack.net/352/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",CineMan Marvel HD
-http://stream.mcquack.net/354/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",CineMan Ужасы HD
-http://stream.mcquack.net/355/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",CineMan Комедия
-http://stream.mcquack.net/356/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Cineman VHS HD
-http://stream.mcquack.net/474/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Cineman Скорая помощь HD
-http://stream.mcquack.net/475/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",CineMan Сваты HD
-http://stream.mcquack.net/359/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Gags Network
-http://stream.mcquack.net/458/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",RAZ 1
-http://stream.mcquack.net/463/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",RAZ 2
-http://stream.mcquack.net/464/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Kino 2
-http://stream.mcquack.net/465/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Iнтер
-http://stream.mcquack.net/174/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Iнтер+
-http://stream.mcquack.net/345/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",ТЕТ HD
-http://stream.mcquack.net/338/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Бiгудi
-http://stream.mcquack.net/340/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",ПлюсПлюс
-http://stream.mcquack.net/339/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",НТН HD
-http://stream.mcquack.net/326/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Мега
-http://stream.mcquack.net/325/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",К1 HD
-http://stream.mcquack.net/270/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",К2 HD
-http://stream.mcquack.net/324/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Zoom Украина
-http://stream.mcquack.net/327/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",2+2
-http://stream.mcquack.net/173/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",ICTV
-http://stream.mcquack.net/158/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",ICTV2
-http://stream.mcquack.net/368/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",СТБ HD
-http://stream.mcquack.net/156/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Новий канал HD
-http://stream.mcquack.net/157/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",1+1 Марафон HD
-http://stream.mcquack.net/172/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Еспресо HD
-http://stream.mcquack.net/84/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Закон ТВ
-http://stream.mcquack.net/406/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Kino 1 HD
-http://stream.mcquack.net/395/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Машина часу HD
-http://stream.mcquack.net/140/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",ЖВЛ+
-http://stream.mcquack.net/139/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Сімейні мелодрами+ HD
-http://stream.mcquack.net/137/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Панянка-селянка+ HD
-http://stream.mcquack.net/134/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Опер за викликом+
-http://stream.mcquack.net/50/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Твiй серiал
-http://stream.mcquack.net/466/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Фронт
-http://stream.mcquack.net/489/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",МузТВ
-http://stream.mcquack.net/86/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Музвар
-http://stream.mcquack.net/467/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",М1
-http://stream.mcquack.net/218/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Bridge HD
-http://stream.mcquack.net/92/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Bridge TV
-http://stream.mcquack.net/318/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Bridge TV Classic
-http://stream.mcquack.net/272/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Европа плюс тв
-http://stream.mcquack.net/184/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",InRating
-http://stream.mcquack.net/147/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",В гостях у сказки 
-http://stream.mcquack.net/93/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Tiji
-http://stream.mcquack.net/111/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",JimJam
-http://stream.mcquack.net/150/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Солнце 
-http://stream.mcquack.net/118/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Da Vinci
-http://stream.mcquack.net/238/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Nick Jr
-http://stream.mcquack.net/220/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Nickelodeon 
-http://stream.mcquack.net/443/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",KinoKazka
-http://stream.mcquack.net/167/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Bolt
-http://stream.mcquack.net/73/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Equalympic HD
-http://stream.mcquack.net/485/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Go3 Sport 1
-http://stream.mcquack.net/416/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",IVI Sport
-http://stream.mcquack.net/457/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Extreme Sports HD
-http://stream.mcquack.net/148/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Trace Sport Stars
-http://stream.mcquack.net/256/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Maincast Кіберспорт
-http://stream.mcquack.net/487/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Maincast Sport
-http://stream.mcquack.net/490/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Qazsport
-http://stream.mcquack.net/72/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Dynamo Kyiv TV HD
-http://stream.mcquack.net/396/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Спорт 1 Украина
-http://stream.mcquack.net/461/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Спорт 3 Украина
-http://stream.mcquack.net/393/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Спорт 4 Украина
-http://stream.mcquack.net/394/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Спорт 5
-http://stream.mcquack.net/212/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Setanta Sports 1
-http://stream.mcquack.net/234/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Setanta Sports 2
-http://stream.mcquack.net/235/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Eurosport 1
-http://stream.mcquack.net/176/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Ott Club+Реклама",Eurosport 2
-http://stream.mcquack.net/192/tracks-v1a1/mono.ts.m3u8
-
-
-
-
-
-
-
-
-
-
-
-#EXTINF:-1 group-title="Агронет",Первый Канал
-http://195.26.83.96:7013/play/12/index.m3u8
-#EXTINF:-1 group-title="Агронет",Россия 1
-http://195.26.83.96:7013/play/13/index.m3u8
-#EXTINF:-1 group-title="Агронет",Москва 24
-http://195.26.83.96:7007/play/a008/index.m3u8
-#EXTINF:-1 group-title="Агронет",Viasat Nature
-http://195.26.83.96:7013/play/37/index.m3u8
-#EXTINF:-1 group-title="Агронет",Тайны Галактики
-http://195.26.83.96:7007/play/a00j/index.m3u8
-#EXTINF:-1 group-title="Агронет",Доктор
-http://195.26.83.96:7009/play/a00k/index.m3u8
-#EXTINF:-1 group-title="Агронет",RTG TV
-http://195.26.83.96:7007/play/a00n/index.m3u8
-#EXTINF:-1 group-title="Агронет",Детский мир
-http://195.26.83.96:7007/play/14/index.m3u8
-#EXTINF:-1 group-title="Агронет",Загородная жизнь
-http://195.26.83.96:7007/play/10/index.m3u8
-#EXTINF:-1 group-title="Агронет",Мужской
-http://195.26.83.96:7007/play/11/index.m3u8
-#EXTINF:-1 group-title="Агронет",Известия
-http://195.26.83.96:7009/play/a00j/index.m3u8
-#EXTINF:-1 group-title="Агронет",Че
-http://195.26.83.96:7009/play/89/index.m3u8
-#EXTINF:-1 group-title="Агронет",RT DOC HD
-http://195.26.83.96:7017/play/a00t/index.m3u8
-#EXTINF:-1 group-title="Агронет",Суббота
-http://195.26.83.96:7013/play/a00e/index.m3u8
-#EXTINF:-1 group-title="Агронет",о2тв
-http://195.26.83.96:7006/play/1/index.m3u8
-#EXTINF:-1 group-title="Агронет",Русский Иллюзион
-http://195.26.83.96:7006/play/a00y/index.m3u8
-#EXTINF:-1 group-title="Агронет",Дом кино
-http://195.26.83.96:7005/play/a00o/index.m3u8
-#EXTINF:-1 group-title="Агронет",Кинохит HD
-http://195.26.83.96:7005/play/a00m/index.m3u8
-#EXTINF:-1 group-title="Агронет",Русский Роман
-http://195.26.83.96:7005/play/a00n/index.m3u8
-#EXTINF:-1 group-title="Агронет",Театр
-http://195.26.83.96:7005/play/16/index.m3u8
-#EXTINF:-1 group-title="Агронет",СТС Kids
-http://195.26.83.96:7006/play/a00z/index.m3u8
-#EXTINF:-1 group-title="Агронет",Бобёр
-http://195.26.83.96:7005/play/a00p/index.m3u8
-#EXTINF:-1 group-title="Агронет",BRIDGE TV
-http://195.26.83.96:7007/play/a00m/index.m3u8
-#EXTINF:-1 group-title="Агронет",Шансон ТВ
-http://195.26.83.96:7005/play/a00l/index.m3u8
-#EXTINF:-1 group-title="Агронет",КХЛ ТВ
-http://195.26.83.96:7007/play/4/index.m3u8
-#EXTINF:-1 group-title="Агронет",Viasat Sport
-http://195.26.83.96:7013/play/a00f/index.m3u8
-
-
-
-
-#EXTINF:-1 group-title="Велком",Ultra 4K Extreme
-http://46.53.200.153:7777/play/test_krask1/index.m3u8
-#EXTINF:-1 group-title="Велком",viju Explore
-http://46.53.200.153:7777/play/a01i/index.m3u8
-#EXTINF:-1 group-title="Велком",viju History
-http://46.53.200.153:7777/play/a01j/index.m3u8
-#EXTINF:-1 group-title="Велком",viju Nature
-http://46.53.200.153:7777/play/a01k/index.m3u8
-#EXTINF:-1 group-title="Велком",TV XXI
-http://46.53.200.153:7777/play/TV-21M/index.m3u8
-#EXTINF:-1 group-title="Велком",Сапфир HD
-http://46.53.200.153:7777/play/Sapfir_HD/index.m3u8
-#EXTINF:-1 group-title="Велком",Витебск
-http://46.53.200.153:7777/play/a00h/index.m3u8
-#EXTINF:-1 group-title="Велком",Буг ТВ HD
-http://46.53.200.153:7777/play/Bug_TV_HD/index.m3u8
-#EXTINF:-1 group-title="Велком",Светлое ТВ
-http://46.53.200.153:7777/play/svetloetv/index.m3u8
-#EXTINF:-1 group-title="Велком",Наш Кинопоказ
-http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
-#EXTINF:-1 group-title="Велком",RTG HD
-http://46.53.200.153:7777/play/a00u/index.m3u8
-#EXTINF:-1 group-title="Велком",Viju TV1000 Новелла HD
-http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
-#EXTINF:-1 group-title="Велком",Viju TV1000 Romantica HD
-http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
-#EXTINF:-1 group-title="Велком",TV1000
-http://46.53.200.153:7777/play/TV_1000/index.m3
-#EXTINF:-1 group-title="Велком",TV1000 Action
-http://46.53.200.153:7777/play/a01h/index.m3u8
-#EXTINF:-1 group-title="Велком",TV1000 Русское Кино
-http://46.53.200.153:7777/play/a01g/index.m3u8
-#EXTINF:-1 group-title="Велком",VIP Comedy HD
-http://46.53.200.153:7777/play/Viju_Comedy_HD/index.m3u8
-#EXTINF:-1 group-title="Велком",VIP Megahit HD
-http://46.53.200.153:7777/play/Viju_Megahit_HD/index.m3u8
-#EXTINF:-1 group-title="Велком",VIP Premiere HD
-http://46.53.200.153:7777/play/Viju_Premiere/index.m3u8
-#EXTINF:-1 group-title="Велком",VIP Serial HD
-http://46.53.200.153:7777/play/Viju_Serial_HD/index.m3u8
-#EXTINF:-1 group-title="Велком",Шансон ТВ
-http://46.53.200.153:7777/play/Shanson_TV/index.m3u8
-#EXTINF:-1 group-title="Велком",Европа плюс ТВ
-http://46.53.200.153:7777/play/EuropaPlus/index.m3u8
-#EXTINF:-1 group-title="Велком",Live music channel
-http://46.53.200.153:7777/play/Live_music_channel/index.m3u8
-#EXTINF:-1 group-title="Велком",Viasat Sport HD
-http://46.53.200.153:7777/play/a01l/index.m3u8
-#EXTINF:-1 group-title="Велком",Viasat Sport
-http://46.53.200.153:7777/play/Viasat_Sport/index.m3u8u8
-
-
-
-
-
-
-
-
-#EXTINF:-1 group-title="Линкинтел",Рен ТВ
-http://194.152.35.17/ren_tv/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Россия 1
-http://194.152.35.17/rossiya_1/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",НТВ
-http://194.152.35.17/ntv/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",ТНТ
-http://194.152.35.17/tnt/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",ТНТ4
-http://194.152.35.17/tnt4/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",2x2
-http://194.152.35.17/2x2/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Пятый канал
-http://194.152.35.17/5-kanal/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Amedia Hit
-http://194.152.35.17/amedia-hit/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Че
-http://194.152.35.17/che/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Cinema
-http://194.152.35.17/cinema/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Дом Кино Премиум HD
-http://194.152.35.17/dom-kino-premium-hd/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Кино ТВ
-http://194.152.35.17/kino-tv/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",ОТР
-http://194.152.35.17/otr/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Пятница
-http://194.152.35.17/Pyatnica/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",СТС
-http://194.152.35.17/sts/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",ТВЦ
-http://194.152.35.17/tvc/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Ю
-http://194.152.35.17/yu/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Звезда 
-http://194.152.35.17/zvezda/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Мама
-http://194.152.35.17/mama/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Мульт
-http://194.152.35.17/Mult/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Ani
-http://194.152.35.17/ani/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Карусель 
-http://194.152.35.17/Karusel/index.m3u8
-#EXTINF:-1 group-title="Линкинтел",Матч ТВ
-http://194.152.35.17/match/index.m3u8
-
-
-
-
-
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Первый канал
-http://195.64.140.147:10001/991
-#EXTINF:-1 group-title="LLC G&G-Telecom",Россия 1
-http://195.64.140.147:10002/992
-#EXTINF:-1 group-title="LLC G&G-Telecom",Россия К
-http://195.64.140.147:10006/996
-#EXTINF:-1 group-title="LLC G&G-Telecom",Россия 24
-http://195.64.140.147:10007/997
-#EXTINF:-1 group-title="LLC G&G-Telecom",НТВ
-http://195.64.140.147:10004/994
-#EXTINF:-1 group-title="LLC G&G-Telecom",ТНТ
-http://195.64.140.147:10020/9920
-#EXTINF:-1 group-title="LLC G&G-Telecom",ТНТ4
-http://195.64.140.147:10034/34
-#EXTINF:-1 group-title="LLC G&G-Telecom",НТВ Сериал
-http://195.64.140.147:10073/73
-#EXTINF:-1 group-title="LLC G&G-Telecom",НТВ Хит
-http://195.64.140.147:10074/74
-#EXTINF:-1 group-title="LLC G&G-Telecom",НТВ Стиль
-http://195.64.140.147:10173/173
-#EXTINF:-1 group-title="LLC G&G-Telecom",НТВ Право
-http://195.64.140.147:10181/181
-#EXTINF:-1 group-title="LLC G&G-Telecom",Пятый Канал
-http://195.64.140.147:10005/995
-#EXTINF:-1 group-title="LLC G&G-Telecom",РЕН ТВ
-http://195.64.140.147:10011/9911
-#EXTINF:-1 group-title="LLC G&G-Telecom",Animal Planet HD
-http://195.64.140.147:10032/32
-#EXTINF:-1 group-title="LLC G&G-Telecom",Охота и Рыбалка
-http://195.64.140.147:10039/39
-#EXTINF:-1 group-title="LLC G&G-Telecom",Viasat Explore
-http://195.64.140.147:10144/144
-#EXTINF:-1 group-title="LLC G&G-Telecom",Viasat History
-http://195.64.140.147:10145/145
-#EXTINF:-1 group-title="LLC G&G-Telecom",Viasat Nature
-http://195.64.140.147:10146/146
-#EXTINF:-1 group-title="LLC G&G-Telecom",Viju+ Planet
-http://195.64.140.147:10147/147
-#EXTINF:-1 group-title="LLC G&G-Telecom",National Geographic Wild HD
-http://195.64.140.147:10149/149
-#EXTINF:-1 group-title="LLC G&G-Telecom",Terra
-http://195.64.140.147:10150/150
-#EXTINF:-1 group-title="LLC G&G-Telecom",Discovery
-http://195.64.140.147:10151/151
-#EXTINF:-1 group-title="LLC G&G-Telecom",Investigation Discovery
-http://195.64.140.147:10152/152
-#EXTINF:-1 group-title="LLC G&G-Telecom",National Geographic
-http://195.64.140.147:10153/153
-#EXTINF:-1 group-title="LLC G&G-Telecom",История
-http://195.64.140.147:10156/156
-#EXTINF:-1 group-title="LLC G&G-Telecom",Travel Channel
-http://195.64.140.147:10158/158
-#EXTINF:-1 group-title="LLC G&G-Telecom",RTG HD
-http://195.64.140.147:10159/159
-#EXTINF:-1 group-title="LLC G&G-Telecom",Оружие
-http://195.64.140.147:10160/160
-#EXTINF:-1 group-title="LLC G&G-Telecom",Моя Планета
-http://195.64.140.147:10161/161
-#EXTINF:-1 group-title="LLC G&G-Telecom",Охотник и Рыболов
-http://195.64.140.147:10162/162
-#EXTINF:-1 group-title="LLC G&G-Telecom",Большая Азия
-http://195.64.140.147:10175/175
-#EXTINF:-1 group-title="LLC G&G-Telecom",Наука
-http://195.64.140.147:10176/176
-#EXTINF:-1 group-title="LLC G&G-Telecom",Доктор
-http://195.64.140.147:10177/177
-#EXTINF:-1 group-title="LLC G&G-Telecom",Живи
-http://195.64.140.147:10178/178
-#EXTINF:-1 group-title="LLC G&G-Telecom",Дикий
-http://195.64.140.147:10139/139
-#EXTINF:-1 group-title="LLC G&G-Telecom",Загородная Жизнь
-http://195.64.140.147:10180/180
-#EXTINF:-1 group-title="LLC G&G-Telecom",CGTN Русский
-http://195.64.140.147:10182/182
-#EXTINF:-1 group-title="LLC G&G-Telecom",Love Nature
-http://195.64.140.147:10214/214
-#EXTINF:-1 group-title="LLC G&G-Telecom",Диалоги о Рыбалке
-http://195.64.140.147:10117/117
-#EXTINF:-1 group-title="LLC G&G-Telecom",Поехали!
-http://195.64.140.147:10168/168
-#EXTINF:-1 group-title="LLC G&G-Telecom",Galaxy
-http://195.64.140.147:10169/169
-#EXTINF:-1 group-title="LLC G&G-Telecom",Зоопарк
-http://195.64.140.147:10170/170
-#EXTINF:-1 group-title="LLC G&G-Telecom",Здоровое ТВ
-http://195.64.140.147:10171/171
-#EXTINF:-1 group-title="LLC G&G-Telecom",ОТР
-http://195.64.140.147:10009/999
-#EXTINF:-1 group-title="LLC G&G-Telecom",ТВ Центр
-http://195.64.140.147:10010/9910
-#EXTINF:-1 group-title="LLC G&G-Telecom",СПАС
-http://195.64.140.147:10012/12
-#EXTINF:-1 group-title="LLC G&G-Telecom",СТС
-http://195.64.140.147:10013/9913
-#EXTINF:-1 group-title="LLC G&G-Telecom",ТВ3
-http://195.64.140.147:10014/9914
-#EXTINF:-1 group-title="LLC G&G-Telecom",Пятница
-http://195.64.140.147:10015/9915
-#EXTINF:-1 group-title="LLC G&G-Telecom",Звезда
-http://195.64.140.147:10016/9916
-#EXTINF:-1 group-title="LLC G&G-Telecom",Домашний
-http://195.64.140.147:10018/18
-#EXTINF:-1 group-title="LLC G&G-Telecom",Мир
-http://195.64.140.147:10019/19
-#EXTINF:-1 group-title="LLC G&G-Telecom",Ю
-http://195.64.140.147:10021/9921
-#EXTINF:-1 group-title="LLC G&G-Telecom",Че!
-http://195.64.140.147:10022/22
-#EXTINF:-1 group-title="LLC G&G-Telecom",2x2
-http://195.64.140.147:10023/23
-#EXTINF:-1 group-title="LLC G&G-Telecom",360
-http://195.64.140.147:10024/24
-#EXTINF:-1 group-title="LLC G&G-Telecom",Москва 24
-http://195.64.140.147:10025/25
-#EXTINF:-1 group-title="LLC G&G-Telecom",Телекафе
-http://195.64.140.147:10026/26
-#EXTINF:-1 group-title="LLC G&G-Telecom",Усадьба
-http://195.64.140.147:10028/28
-#EXTINF:-1 group-title="LLC G&G-Telecom",Авто плюс
-http://195.64.140.147:10029/29
-#EXTINF:-1 group-title="LLC G&G-Telecom",Домашние Животные
-http://195.64.140.147:10030/30
-#EXTINF:-1 group-title="LLC G&G-Telecom",Точка Отрыва
-http://195.64.140.147:10031/31
-#EXTINF:-1 group-title="LLC G&G-Telecom",Channel 9 FHD IL
-http://195.64.140.147:10033/33
-#EXTINF:-1 group-title="LLC G&G-Telecom",Кухня ТВ
-http://195.64.140.147:10037/37
-#EXTINF:-1 group-title="LLC G&G-Telecom",78 HD
-http://195.64.140.147:10038/38
-#EXTINF:-1 group-title="LLC G&G-Telecom",Суббота
-http://195.64.140.147:10041/41
-#EXTINF:-1 group-title="LLC G&G-Telecom",Киносемья
-http://195.64.140.147:10042/42
-#EXTINF:-1 group-title="LLC G&G-Telecom",Киноужас
-http://195.64.140.147:10043/43
-#EXTINF:-1 group-title="LLC G&G-Telecom",Киномикс
-http://195.64.140.147:10044/44
-#EXTINF:-1 group-title="LLC G&G-Telecom",Киносвидание
-http://195.64.140.147:10045/45
-#EXTINF:-1 group-title="LLC G&G-Telecom",Кинохит
-http://195.64.140.147:10046/46
-#EXTINF:-1 group-title="LLC G&G-Telecom",Кинокомедия
-http://195.64.140.147:10047/47
-#EXTINF:-1 group-title="LLC G&G-Telecom",Киносерия
-http://195.64.140.147:10048/48
-#EXTINF:-1 group-title="LLC G&G-Telecom",Индийское Кино
-http://195.64.140.147:10049/49
-#EXTINF:-1 group-title="LLC G&G-Telecom",Кино ТВ
-http://195.64.140.147:10050/50
-#EXTINF:-1 group-title="LLC G&G-Telecom",Мужское Кино
-http://195.64.140.147:10051/51
-#EXTINF:-1 group-title="LLC G&G-Telecom",Родное Кино
-http://195.64.140.147:10052/52
-#EXTINF:-1 group-title="LLC G&G-Telecom",Наше Новое Кино
-http://195.64.140.147:10053/53
-#EXTINF:-1 group-title="LLC G&G-Telecom",Настоящее Страшное ТВ
-http://195.64.140.147:10054/54
-#EXTINF:-1 group-title="LLC G&G-Telecom",Синема HD
-http://195.64.140.147:10055/55
-#EXTINF:-1 group-title="LLC G&G-Telecom",Сапфир
-http://195.64.140.147:10056/56
-#EXTINF:-1 group-title="LLC G&G-Telecom",Дом Кино
-http://195.64.140.147:10057/57
-#EXTINF:-1 group-title="LLC G&G-Telecom",Киносат
-http://195.64.140.147:10058/58
-#EXTINF:-1 group-title="LLC G&G-Telecom",Amedia 1
-http://195.64.140.147:10059/59
-#EXTINF:-1 group-title="LLC G&G-Telecom",Amedia 2
-http://195.64.140.147:10060/60
-#EXTINF:-1 group-title="LLC G&G-Telecom",Классика Кино
-http://195.64.140.147:10061/61
-#EXTINF:-1 group-title="LLC G&G-Telecom",Amedia Premium
-http://195.64.140.147:10062/62
-#EXTINF:-1 group-title="LLC G&G-Telecom",Start Air
-http://195.64.140.147:10063/63
-#EXTINF:-1 group-title="LLC G&G-Telecom",Kinojam 1
-http://195.64.140.147:10064/64
-#EXTINF:-1 group-title="LLC G&G-Telecom",Paramount Comedy
-http://195.64.140.147:10065/65
-#EXTINF:-1 group-title="LLC G&G-Telecom",FAN
-http://195.64.140.147:10066/66
-#EXTINF:-1 group-title="LLC G&G-Telecom",TV1000
-http://195.64.140.147:10067/67
-#EXTINF:-1 group-title="LLC G&G-Telecom",TV1000 Русское Кино
-http://195.64.140.147:10069/69
-#EXTINF:-1 group-title="LLC G&G-Telecom",VIP Comedy HD
-http://195.64.140.147:10070/70
-#EXTINF:-1 group-title="LLC G&G-Telecom",VIP Megahit HD
-http://195.64.140.147:10071/71
-#EXTINF:-1 group-title="LLC G&G-Telecom",VIP Premiere HD
-http://195.64.140.147:10072/72
-#EXTINF:-1 group-title="LLC G&G-Telecom",Русский Бестселлер
-http://195.64.140.147:10075/75
-#EXTINF:-1 group-title="LLC G&G-Telecom",Русский Роман
-http://195.64.140.147:10076/9976
-#EXTINF:-1 group-title="LLC G&G-Telecom",Русский Детектив
-http://195.64.140.147:10077/77
-#EXTINF:-1 group-title="LLC G&G-Telecom",Мосфильм. Золотая коллекция
-http://195.64.140.147:10078/78
-#EXTINF:-1 group-title="LLC G&G-Telecom",HollyWood HD
-http://195.64.140.147:10079/79
-#EXTINF:-1 group-title="LLC G&G-Telecom",Кинеко
-http://195.64.140.147:10080/80
-#EXTINF:-1 group-title="LLC G&G-Telecom",Дом Кино Премиум
-http://195.64.140.147:10081/81
-#EXTINF:-1 group-title="LLC G&G-Telecom",Plan B
-http://195.64.140.147:10082/82
-#EXTINF:-1 group-title="LLC G&G-Telecom",Bollywood HD
-http://195.64.140.147:10083/83
-#EXTINF:-1 group-title="LLC G&G-Telecom",Кинопремьера HD
-http://195.64.140.147:10084/84
-#EXTINF:-1 group-title="LLC G&G-Telecom",.RED
-http://195.64.140.147:10085/85
-#EXTINF:-1 group-title="LLC G&G-Telecom",.Sci-Fi
-http://195.64.140.147:10086/86
-#EXTINF:-1 group-title="LLC G&G-Telecom",.Black
-http://195.64.140.147:10087/87
-#EXTINF:-1 group-title="LLC G&G-Telecom",ЕвроКино
-http://195.64.140.147:10088/88
-#EXTINF:-1 group-title="LLC G&G-Telecom",Мир Сериала
-http://195.64.140.147:10089/89
-#EXTINF:-1 group-title="LLC G&G-Telecom",Иллюзион+
-http://195.64.140.147:10090/90
-#EXTINF:-1 group-title="LLC G&G-Telecom",Любимое Кино
-http://195.64.140.147:10091/91
-#EXTINF:-1 group-title="LLC G&G-Telecom",Комедия
-http://195.64.140.147:10092/92
-#EXTINF:-1 group-title="LLC G&G-Telecom",Русский Иллюзион
-http://195.64.140.147:10093/93
-#EXTINF:-1 group-title="LLC G&G-Telecom",365 Дней
-http://195.64.140.147:10095/95
-#EXTINF:-1 group-title="LLC G&G-Telecom",Авто 24
-http://195.64.140.147:10118/118
-#EXTINF:-1 group-title="LLC G&G-Telecom",Вопросы и ответы
-http://195.64.140.147:10120/120
-#EXTINF:-1 group-title="LLC G&G-Telecom",TLC
-http://195.64.140.147:10137/137
-#EXTINF:-1 group-title="LLC G&G-Telecom",КВН ТВ
-http://195.64.140.147:10138/138
-#EXTINF:-1 group-title="LLC G&G-Telecom",СТС Love
-http://195.64.140.147:10140/140
-#EXTINF:-1 group-title="LLC G&G-Telecom",Победа
-http://195.64.140.147:10141/141
-#EXTINF:-1 group-title="LLC G&G-Telecom",Продвижение
-http://195.64.140.147:10142/142
-#EXTINF:-1 group-title="LLC G&G-Telecom",Пёс и Ко
-http://195.64.140.147:10143/143
-#EXTINF:-1 group-title="LLC G&G-Telecom",Звезда+
-http://195.64.140.147:10155/155
-#EXTINF:-1 group-title="LLC G&G-Telecom",Арсенал HD
-http://195.64.140.147:10157/157
-#EXTINF:-1 group-title="LLC G&G-Telecom",Союзный
-http://195.64.140.147:10164/164
-#EXTINF:-1 group-title="LLC G&G-Telecom",Кто есть Кто
-http://195.64.140.147:10165/165
-#EXTINF:-1 group-title="LLC G&G-Telecom",Время
-http://195.64.140.147:10166/166
-#EXTINF:-1 group-title="LLC G&G-Telecom",Ностальгия
-http://195.64.140.147:10167/167
-#EXTINF:-1 group-title="LLC G&G-Telecom",Психология 21
-http://195.64.140.147:10174/174
-#EXTINF:-1 group-title="LLC G&G-Telecom",Наша Тема
-http://195.64.140.147:10172/172
-#EXTINF:-1 group-title="LLC G&G-Telecom",Euronews
-http://195.64.140.147:10183/183
-#EXTINF:-1 group-title="LLC G&G-Telecom",Ключ
-http://195.64.140.147:10184/184
-#EXTINF:-1 group-title="LLC G&G-Telecom",Известия
-http://195.64.140.147:10185/185
-#EXTINF:-1 group-title="LLC G&G-Telecom",Санкт-Петербург
-http://195.64.140.147:10186/186
-#EXTINF:-1 group-title="LLC G&G-Telecom",МИР 24
-http://195.64.140.147:10187/187
-#EXTINF:-1 group-title="LLC G&G-Telecom",Открытый Мир
-http://195.64.140.147:10188/188
-#EXTINF:-1 group-title="LLC G&G-Telecom",Жара
-http://195.64.140.147:10202/202
-#EXTINF:-1 group-title="LLC G&G-Telecom",Сарафан
-http://195.64.140.147:10203/203
-#EXTINF:-1 group-title="LLC G&G-Telecom",Москва Доверие
-http://195.64.140.147:10189/189
-#EXTINF:-1 group-title="LLC G&G-Telecom",MTV 00s
-http://195.64.140.147:10190/190
-#EXTINF:-1 group-title="LLC G&G-Telecom",MTV 80s
-http://195.64.140.147:10191/191
-#EXTINF:-1 group-title="LLC G&G-Telecom",MTV 90s
-http://195.64.140.147:10192/192
-#EXTINF:-1 group-title="LLC G&G-Telecom",MTV rus
-http://195.64.140.147:10193/193
-#EXTINF:-1 group-title="LLC G&G-Telecom",МузТВ
-http://195.64.140.147:10017/17
-#EXTINF:-1 group-title="LLC G&G-Telecom",RU.TV
-http://195.64.140.147:10035/35
-#EXTINF:-1 group-title="LLC G&G-Telecom",Европа плюс ТВ
-http://195.64.140.147:10036/36
-#EXTINF:-1 group-title="LLC G&G-Telecom",Шансон ТВ
-http://195.64.140.147:10195/195
-#EXTINF:-1 group-title="LLC G&G-Telecom",Музыка Первого
-http://195.64.140.147:10196/196
-#EXTINF:-1 group-title="LLC G&G-Telecom",Bridge TV Шлягер
-http://195.64.140.147:10197/197
-#EXTINF:-1 group-title="LLC G&G-Telecom",Bridge TV Classic
-http://195.64.140.147:10040/40
-#EXTINF:-1 group-title="LLC G&G-Telecom",Bridge TV Русский Хит
-http://195.64.140.147:10194/194
-#EXTINF:-1 group-title="LLC G&G-Telecom",Bridge TV Fresh
-http://195.64.140.147:10198/198
-#EXTINF:-1 group-title="LLC G&G-Telecom",Bridge TV HITS
-http://195.64.140.147:10199/199
-#EXTINF:-1 group-title="LLC G&G-Telecom",Bridge TV Deluxe
-http://195.64.140.147:10200/200
-#EXTINF:-1 group-title="LLC G&G-Telecom",ТНТ Music
-http://195.64.140.147:10201/201
-#EXTINF:-1 group-title="LLC G&G-Telecom",Da Vinci
-http://195.64.140.147:10154/154
-#EXTINF:-1 group-title="LLC G&G-Telecom",Nickelodeon HD
-http://195.64.140.147:10121/121
-#EXTINF:-1 group-title="LLC G&G-Telecom",Детский Мир
-http://195.64.140.147:10119/119
-#EXTINF:-1 group-title="LLC G&G-Telecom",Солнце
-http://195.64.140.147:10027/27
-#EXTINF:-1 group-title="LLC G&G-Telecom",Карусель
-http://195.64.140.147:10008/998
-#EXTINF:-1 group-title="LLC G&G-Telecom",Gulli Girl
-http://195.64.140.147:10122/122
-#EXTINF:-1 group-title="LLC G&G-Telecom",Лёва HD
-http://195.64.140.147:10123/123
-#EXTINF:-1 group-title="LLC G&G-Telecom",О!
-http://195.64.140.147:10124/124
-#EXTINF:-1 group-title="LLC G&G-Telecom",Nick JR
-http://195.64.140.147:10125/125
-#EXTINF:-1 group-title="LLC G&G-Telecom",Наше Детство
-http://195.64.140.147:10126/126
-#EXTINF:-1 group-title="LLC G&G-Telecom",МАМА
-http://195.64.140.147:10127/127
-#EXTINF:-1 group-title="LLC G&G-Telecom",Tiji
-http://195.64.140.147:10128/128
-#EXTINF:-1 group-title="LLC G&G-Telecom",СТС Kids
-http://195.64.140.147:10129/129
-#EXTINF:-1 group-title="LLC G&G-Telecom",Супергерои
-http://195.64.140.147:10130/130
-#EXTINF:-1 group-title="LLC G&G-Telecom",Уникум
-http://195.64.140.147:10131/131
-#EXTINF:-1 group-title="LLC G&G-Telecom",Мульт
-http://195.64.140.147:10132/132
-#EXTINF:-1 group-title="LLC G&G-Telecom",Бобёр
-http://195.64.140.147:10163/163
-#EXTINF:-1 group-title="LLC G&G-Telecom",ANI
-http://195.64.140.147:10133/133
-#EXTINF:-1 group-title="LLC G&G-Telecom",Мультимузыка
-http://195.64.140.147:10134/134
-#EXTINF:-1 group-title="LLC G&G-Telecom",Мультиландия
-http://195.64.140.147:10135/135
-#EXTINF:-1 group-title="LLC G&G-Telecom",В Гостях у Сказки
-http://195.64.140.147:10136/136
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Первый канал HD
+http://95.181.17.26/dvr01/hd1/1kanal_hd/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Первый канал
+http://arbiter.bolshoe.tv/?path=streaming/1kanal/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Россия К
+http://95.181.17.18/dvr01/sd2/kultura/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",ТНТ4
+http://95.181.17.14/dvr02/mobile2/comedytv/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",ТНТ
+http://95.181.17.26/dvr02/sd2/tnt/chunks.m3u8?&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",НТВ
+http://arbiter.bolshoe.tv/?path=streaming/ntv/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",НТВ Хит
+http://arbiter.bolshoe.tv/?path=abr3/ntv-hit/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",РЕН ТВ
+http://arbiter.bolshoe.tv/?path=streaming/rentv/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Travel+Adventure HD
+http://95.181.17.14/dvr02/mobile2/TravAdHD/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",RTG TV
+http://arbiter.bolshoe.tv/?path=streaming/rtg/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Viasat Explore
+http://arbiter.bolshoe.tv/?path=streaming/viasat_explorer/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Viasat History
+http://95.181.17.18/dvr01/sd2/viasat_history/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",ТНВ-Планета
+http://arbiter.bolshoe.tv/?path=streaming/tnvpl/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Моя планета HD
+http://arbiter.bolshoe.tv/?path=abr1/IQHD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Первый космический
+http://arbiter.bolshoe.tv/?path=abr2/hd_eureka/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Точка РФ
+http://arbiter.bolshoe.tv/?path=abr2/hdlife/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)", Приключения HD
+http://arbiter.bolshoe.tv/?path=abr1/teletravel/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Большая азия
+http://arbiter.bolshoe.tv/?path=abr3/bigasia/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Ocean TV
+http://95.181.17.18/abr3/ocean/71/copy/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Terra HD
+http://arbiter.bolshoe.tv/?path=abr2/natgeo_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Terra
+http://arbiter.bolshoe.tv/?path=abr4/natgeo/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Наша Сибирь HD
+http://arbiter.bolshoe.tv/?path=abr1/nashasibirHD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",.Sci-fi
+http://arbiter.bolshoe.tv/?path=streaming/axnscifi/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",.Red
+http://arbiter.bolshoe.tv/?path=streaming/set/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Русский Иллюзион
+http://arbiter.bolshoe.tv/?path=streaming/rusillusion/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Иллюзион+
+http://arbiter.bolshoe.tv/?path=abr2/illusionplus/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Русский Роман
+http://arbiter.bolshoe.tv/?path=streaming/rus_roman/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",TV XXI
+http://95.181.17.6/streaming/tv21/71/mobile2/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Shot TV
+http://arbiter.bolshoe.tv/?path=abr3/shot_tv/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Феникс+кино
+http://arbiter.bolshoe.tv/?path=streaming/fenixkino/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Киносемья
+http://arbiter.bolshoe.tv/?path=abr2/kinofamily/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Киносерия
+http://arbiter.bolshoe.tv/?path=abr3/kinoseriya/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Кинохит
+http://arbiter.bolshoe.tv/?path=abr2/kinohit/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Индийское кино
+http://arbiter.bolshoe.tv/?path=abr1/india/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Кинокомедия
+http://arbiter.bolshoe.tv/?path=abr1/komedia/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Киноужас
+http://arbiter.bolshoe.tv/?path=abr3/kinouzhas/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Киносвидание
+http://arbiter.bolshoe.tv/?path=abr3/kinosvidanie/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Наше новое кино
+http://arbiter.bolshoe.tv/?path=abr4/nashe_novoe_kino/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Мосфильм. Золотая коллекция HD
+http://arbiter.bolshoe.tv/?path=abr4/mosfilm/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Fan HD
+http://arbiter.bolshoe.tv/?path=abr3/fan_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Победа
+http://arbiter.bolshoe.tv/?path=abr1/pobeda/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",TV1000
+http://arbiter.bolshoe.tv/?path=streaming/tv1000/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",VIP Premiere HD
+http://arbiter.bolshoe.tv/?path=abr2/tv1000_premium_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",VIP Comedy HD
+http://arbiter.bolshoe.tv/?path=abr2/tv_1000_comedy_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",VIP Megahit HD
+http://arbiter.bolshoe.tv/?path=abr2/tv_1000_megahit_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",НСТ
+http://arbiter.bolshoe.tv/?path=streaming/nstv/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Bollywood HD
+http://arbiter.bolshoe.tv/?path=abr1/BollywoodHD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Дом кино
+http://95.181.17.18/dvr01/sd2/domkino/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",ТВ3
+http://arbiter.bolshoe.tv/?path=streaming/tv3/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Капитан фантастика HD
+http://arbiter.bolshoe.tv/?path=abr1/GingerHD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Драйв
+http://arbiter.bolshoe.tv/?path=streaming/drive/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Вопросы и ответы
+http://arbiter.bolshoe.tv/?path=streaming/voprotvet/71/tvrec/chunks.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Домашние животные
+http://arbiter.bolshoe.tv/?path=streaming/domzhivot/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",БелРос
+http://arbiter.bolshoe.tv/?path=streaming/tro/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Психология 21
+http://arbiter.bolshoe.tv/?path=streaming/psyhology/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Сделано в Кузбасе
+http://arbiter.bolshoe.tv/?path=streaming/sdelanovsibiri/71/hd/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",RT HD
+http://arbiter.bolshoe.tv/?path=streaming/rthd/71/hd/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",RT
+http://arbiter.bolshoe.tv/?path=abr2/rtdhden/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",RT Д HD
+http://arbiter.bolshoe.tv/?path=abr2/rtdhdru/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Ретро
+http://arbiter.bolshoe.tv/?path=abr3/retro/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",8 Канал
+http://arbiter.bolshoe.tv/?path=abr1/8kanal/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Суббота
+http://arbiter.bolshoe.tv/?path=abr2/super_sd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Здоровое ТВ
+http://arbiter.bolshoe.tv/?path=mobile6/zdorovtv/71/tvrec/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",2x2
+http://arbiter.bolshoe.tv/?path=abr1/2x2tv/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Авто плюс
+http://arbiter.bolshoe.tv/?path=abr1/auto_plus/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Мир
+http://arbiter.bolshoe.tv/?path=abr1/mir/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Мир 24
+http://arbiter.bolshoe.tv/?path=abr3/mir24hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Спас
+http://95.181.17.14/dvr02/mobile2/spas/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",СТС
+http://arbiter.bolshoe.tv/?path=abr1/sts/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",СТС Love
+http://95.181.17.14/dvr02/mobile2/sts_love/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Тонус ТВ
+http://arbiter.bolshoe.tv/?path=abr1/tonustv/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Время
+http://arbiter.bolshoe.tv/?path=abr1/vremya/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",360° HD
+http://arbiter.bolshoe.tv/?path=streaming/podmoscowe360/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",РЖД ТВ
+http://arbiter.bolshoe.tv/?path=abr2/RGDHD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Арсенал
+http://arbiter.bolshoe.tv/?path=abr2/arsenal/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Продвижение
+http://95.181.17.26/streaming/prodvizhenie/71/mobile1/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Еда HD
+http://arbiter.bolshoe.tv/?path=abr2/edahd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Поехали!
+http://arbiter.bolshoe.tv/?path=abr2/poehali/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Беларусь 24
+http://arbiter.bolshoe.tv/?path=abr4/belarus_24/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Дорама
+http://95.181.17.26/dvr01/hd1/dorama/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Кухня ТВ
+http://arbiter.bolshoe.tv/?path=abr4/kitchentv/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Мир 24
+http://arbiter.bolshoe.tv/?path=abr4/mir24hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Анекдот ТВ
+http://arbiter.bolshoe.tv/?path=abr3/anekdot/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Fashion TV
+http://arbiter.bolshoe.tv/?path=abr3/fashion/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Калейдоскоп ТВ
+http://arbiter.bolshoe.tv/?path=abr3/kaleydoskop/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Вместе-РФ
+http://arbiter.bolshoe.tv/?path=abr2/rzd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Пятница!
+http://arbiter.bolshoe.tv/?path=streaming/friday/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Пятый канал
+http://arbiter.bolshoe.tv/?path=streaming/5kanal/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Домашний
+http://arbiter.bolshoe.tv/?path=streaming/domashny/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Живи
+http://arbiter.bolshoe.tv/?path=streaming/jv/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",ОТР
+http://arbiter.bolshoe.tv/?path=streaming/otr/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Сарафан
+http://arbiter.bolshoe.tv/?path=streaming/sarafan/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Телекафе
+http://arbiter.bolshoe.tv/?path=streaming/telekafe/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Усадьба
+http://arbiter.bolshoe.tv/?path=streaming/usadba/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Ю
+http://95.181.17.6/dvr01/mobile2/utv/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",1HD
+http://arbiter.bolshoe.tv/?path=abr1/1hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Bridge TV
+http://arbiter.bolshoe.tv/?path=streaming/brigge/71/tvrec/chunks.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Bridge TV Русский Хит
+http://arbiter.bolshoe.tv/?path=abr1/rusong_tv/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Bridge TV Classic
+http://arbiter.bolshoe.tv/?path=abr3/bridge_classic/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Bridge TV Rock
+http://arbiter.bolshoe.tv/?path=abr3/bridge_fresh/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Russian MusicBox
+http://arbiter.bolshoe.tv/?path=streaming/mboxru/71/tvrec/chunks.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Европа плюс ТВ
+http://arbiter.bolshoe.tv/?path=streaming/europaplus/71/tvrec/chunks.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",RU.TV
+http://arbiter.bolshoe.tv/?path=streaming/rutv/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",ТНТ Music
+http://arbiter.bolshoe.tv/?path=streaming/aone/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",C Music HD
+http://arbiter.bolshoe.tv/?path=abr1/CMusicHD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",МузТВ
+http://arbiter.bolshoe.tv/?path=streaming/muztv/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Успех
+http://95.181.17.6/streaming/uspeh/71/mobile2/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Союз
+http://95.181.17.18/dvr01/sd2/soyuz/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Бобёр
+http://95.181.17.18/dvr01/sd2/bober/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Мульт HD
+http://arbiter.bolshoe.tv/?path=abr2/tlum_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Мульт
+http://arbiter.bolshoe.tv/?path=abr4/mult/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Карусель
+http://95.181.17.18/dvr01/sd2/karusel/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Мультиландия
+http://arbiter.bolshoe.tv/?path=streaming/multimania/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Мультимузыка
+http://arbiter.bolshoe.tv/?path=streaming/strana/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",СОЛНЦЕ
+http://95.181.17.26/abr1/disney/71/copy/chunks.m3u8?&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Tiji
+http://arbiter.bolshoe.tv/?path=streaming/tiji/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Уникум HD
+http://arbiter.bolshoe.tv/?path=abr1/detckiyHD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Уникум
+http://arbiter.bolshoe.tv/?path=streaming/forkids/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Радость моя
+http://arbiter.bolshoe.tv/?path=streaming/radostmoya/71/tvrec/chunks.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Спорткомплекс 🏆",Матч ТВ HD
+http://arbiter.bolshoe.tv/?path=abr2/match_tv_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч ТВ
-http://195.64.140.147:10003/993
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Арена
-http://195.64.140.147:10096/96
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Боец
-http://195.64.140.147:10097/97
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Sport 5
-http://195.64.140.147:10098/98
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Страна
-http://195.64.140.147:10099/99
+http://95.181.17.26/dvr02/sd2/sport/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Футбол 1 HD
-http://195.64.140.147:10100/100
+http://95.181.17.6/7nvenc/NTVplusfut1HD/71/fhd/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Футбол 2 HD
-http://195.64.140.147:10101/101
+http://arbiter.bolshoe.tv/?path=abr2/NTVplusfut2HD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Футбол 3 HD
-http://195.64.140.147:10102/102
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Премьер HD
-http://195.64.140.147:10103/99103
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Планета
-http://195.64.140.147:10104/104
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Матч HD
-http://195.64.140.147:10105/105
-#EXTINF:-1 group-title="Спорткомплекс 🏆",TRT Sport
-http://195.64.140.147:10106/106
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Футбол
-http://195.64.140.147:10107/107
-#EXTINF:-1 group-title="Спорткомплекс 🏆",КХЛ ТВ
-http://195.64.140.147:10108/108
-#EXTINF:-1 group-title="Спорткомплекс 🏆",КХЛ ТВ HD
-http://195.64.140.147:10109/109
+http://95.181.17.18/dvr01/sd2/NTVplusfut3HD/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Игра HD
+http://arbiter.bolshoe.tv/?path=abr2/sport2HD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Боец
+http://arbiter.bolshoe.tv/?path=abr1/boets/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Спорткомплекс 🏆",Матч Премьер HD
+http://95.181.17.26/dvr01/hd1/NashFutHD/chunks.m3u8?&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Арена HD
+http://95.181.17.26/dvr02/hd1/sport1HD/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Страна HD
+http://95.181.17.18/dvr01/sd2/ntvsport/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Спорткомплекс 🏆",KHL
+http://arbiter.bolshoe.tv/?path=streaming/khl/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Спорткомплекс 🏆",KHL Prime
+http://arbiter.bolshoe.tv/?path=abr2/khlHD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Спорткомплекс 🏆",Viasat Sport
+http://arbiter.bolshoe.tv/?path=streaming/viasat_sport/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",MMA-TV
-http://195.64.140.147:10110/110
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Мир Баскетболла
-http://195.64.140.147:10111/111
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Extreme Sort Channel
-http://195.64.140.147:10112/112
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Viasat Sort
-http://195.64.140.147:10113/113
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Eurosport 1 HD
-http://195.64.140.147:10114/114
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Eurosport 2 HD
-http://195.64.140.147:10115/115
-#EXTINF:-1 group-title="Спорткомплекс 🏆",Ziggo Golf
-http://195.64.140.147:10116/116
+http://arbiter.bolshoe.tv/?path=abr2/sethd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Спорткомплекс 🏆",Телеканал Футбол
+http://arbiter.bolshoe.tv/?path=abr1/futbol/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Спорткомплекс 🏆",Viasat Sport HD
+http://arbiter.bolshoe.tv/?path=abr2/viasat_sport_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiA4OjA0OjQ3IFBNJmhhc2hfdmFsdWU9c1NoOWZrYUdrVTdjeHM5L0J4aDdyUT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+
+#EXTINF:-1 group-title="SMAYL (VPN)",ПЕРВЫЙ КАНАЛ HD
+http://91.205.196.7:8000/play/a014
+#EXTINF:-1 group-title="SMAYL (VPN)",НТВ HD
+http://91.205.196.7:8000/play/a015
+#EXTINF:-1 group-title="SMAYL (VPN)",НТВ СЕРИАЛ
+http://91.205.196.7:8000/play/a02g
+#EXTINF:-1 group-title="SMAYL (VPN)",НТВ ПРАВО
+http://91.205.196.7:8000/play/a02f
+#EXTINF:-1 group-title="SMAYL (VPN)",НТВ СТИЛЬ
+http://91.205.196.7:8000/play/a02e
+#EXTINF:-1 group-title="SMAYL (VPN)",РОССИЯ 24
+http://91.205.196.7:8000/play/a013
+#EXTINF:-1 group-title="SMAYL (VPN)",РЕН ТВ
+http://91.205.196.7:8000/play/a016
+#EXTINF:-1 group-title="SMAYL (VPN)",ТНТ4
+http://91.205.196.7:8000/play/a018
+#EXTINF:-1 group-title="SMAYL (VPN)",ТНТ HD
+http://91.205.196.7:8000/play/a017
+#EXTINF:-1 group-title="SMAYL (VPN)",РОССИЯ К
+http://91.205.196.7:8000/play/a01j
+#EXTINF:-1 group-title="SMAYL (VPN)",РТР ПЛАНЕТА
+http://91.205.196.7:8000/play/a00c
+#EXTINF:-1 group-title="SMAYL (VPN)",NAT GEO WILD HD
+http://91.205.196.7:8000/play/a02a
+#EXTINF:-1 group-title="SMAYL (VPN)",ANIMAL PLANET HD
+http://91.205.196.7:8000/play/a029
+#EXTINF:-1 group-title="SMAYL (VPN)",DISCOVERY CHANNEL HD
+http://91.205.196.7:8000/play/a023
+#EXTINF:-1 group-title="SMAYL (VPN)",NATIONAL GEOGRAPHIC
+http://91.205.196.7:8000/play/a024
+#EXTINF:-1 group-title="SMAYL (VPN)",Охотник и рыболов HD
+http://91.205.196.7:8000/play/a028
+#EXTINF:-1 group-title="SMAYL (VPN)",TLC HD
+http://91.205.196.7:8000/play/a027
+#EXTINF:-1 group-title="SMAYL (VPN)",Пятый international
+http://91.205.196.7:8000/play/a039
+#EXTINF:-1 group-title="SMAYL (VPN)",Домашний International 
+http://91.205.196.7:8000/play/a037
+#EXTINF:-1 group-title="SMAYL (VPN)",СТС Kids international
+http://91.205.196.7:8000/play/a03a
+#EXTINF:-1 group-title="SMAYL (VPN)",СТС international
+http://91.205.196.7:8000/play/a036
+#EXTINF:-1 group-title="SMAYL (VPN)",Рен ТВ international 
+http://91.205.196.7:8000/play/a038
+#EXTINF:-1 group-title="SMAYL (VPN)",EURONEWS
+http://91.205.196.7:8000/play/a00x
+#EXTINF:-1 group-title="SMAYL (VPN)",МИР 24
+http://91.205.196.7:8000/play/a011
+#EXTINF:-1 group-title="SMAYL (VPN)",РБК
+http://91.205.196.7:8000/play/a010
+#EXTINF:-1 group-title="SMAYL (VPN)",МИР
+http://91.205.196.7:8000/play/a012
+#EXTINF:-1 group-title="SMAYL (VPN)",ПЯТНИЦА
+http://91.205.196.7:8000/play/a01a
+#EXTINF:-1 group-title="SMAYL (VPN)",СТС
+http://91.205.196.7:8000/play/a019
+#EXTINF:-1 group-title="SMAYL (VPN)",Пятый канал
+http://91.205.196.7:8000/play/a01c
+#EXTINF:-1 group-title="SMAYL (VPN)",ДОМАШНИЙ
+http://91.205.196.7:8000/play/a01b
+#EXTINF:-1 group-title="SMAYL (VPN)",ТВЦ
+http://91.205.196.7:8000/play/a01g
+#EXTINF:-1 group-title="SMAYL (VPN)",ЗВЕЗДА
+http://91.205.196.7:8000/play/a01h
+#EXTINF:-1 group-title="SMAYL (VPN)",АВТО ПЛЮС
+http://91.205.196.7:8000/play/a026
+#EXTINF:-1 group-title="SMAYL (VPN)",ТЕЛЕКАФЕ
+http://91.205.196.7:8000/play/a02d
+#EXTINF:-1 group-title="SMAYL (VPN)",КУХНЯ ТВ
+http://91.205.196.7:8000/play/a02b
+#EXTINF:-1 group-title="SMAYL (VPN)",TV1000 HD
+http://91.205.196.7:8000/play/a02j
+#EXTINF:-1 group-title="SMAYL (VPN)",КИНОМИКС HD
+http://91.205.196.7:8000/play/a02k
+#EXTINF:-1 group-title="SMAYL (VPN)",КИНОПРЕМЬЕРА HD
+http://91.205.196.7:8000/play/a02m
+#EXTINF:-1 group-title="SMAYL (VPN)",МУЖСКОЕ КИНО HD
+http://91.205.196.7:8000/play/a02n
+#EXTINF:-1 group-title="SMAYL (VPN)",Наше Новое кино
+http://91.205.196.7:8000/play/a03k
+#EXTINF:-1 group-title="SMAYL (VPN)",ИНДИЙСКОЕ КИНО
+http://91.205.196.7:8000/play/a02q
+#EXTINF:-1 group-title="SMAYL (VPN)",ИНДИЯ
+http://91.205.196.7:8000/play/a02r
+#EXTINF:-1 group-title="SMAYL (VPN)",ТВ3
+http://91.205.196.7:8000/play/a02p
+#EXTINF:-1 group-title="SMAYL (VPN)",ЕВРОКИНО HD
+http://91.205.196.7:8000/play/a02o
+#EXTINF:-1 group-title="SMAYL (VPN)",Delta Music
+http://91.205.196.7:8000/play/a035
+#EXTINF:-1 group-title="SMAYL (VPN)",Romance
+http://91.205.196.7:8000/play/a03j
+#EXTINF:-1 group-title="SMAYL (VPN)",СТС KIDS
+http://91.205.196.7:8000/play/a01k
+#EXTINF:-1 group-title="SMAYL (VPN)",BABY TV
+http://91.205.196.7:8000/play/a01p
+#EXTINF:-1 group-title="SMAYL (VPN)",КАРУСЕЛЬ
+http://91.205.196.7:8000/play/a01o
+#EXTINF:-1 group-title="SMAYL (VPN)",NICK JR
+http://91.205.196.7:8000/play/a01q
+#EXTINF:-1 group-title="SMAYL (VPN)",NICKELODEON HD
+http://91.205.196.7:8000/play/a01r
+#EXTINF:-1 group-title="SMAYL (VPN)",SONG TV Russia HD
+http://91.205.196.7:8000/play/a01x
+#EXTINF:-1 group-title="SMAYL (VPN)",Музыка первого HD
+http://91.205.196.7:8000/play/a01y
+#EXTINF:-1 group-title="SMAYL (VPN)",Шансон ТВ
+http://91.205.196.7:8000/play/a01w
+#EXTINF:-1 group-title="SMAYL (VPN)",МАТЧ! БОЕЦ
+http://91.205.196.7:8000/play/a02s
+#EXTINF:-1 group-title="SMAYL (VPN)",FAST SPORT HD
+http://91.205.196.7:8000/play/a02t
+#EXTINF:-1 group-title="SMAYL (VPN)",EUROSPORT 1 HD
+http://91.205.196.7:8000/play/a02v
+#EXTINF:-1 group-title="SMAYL (VPN)",EUROSPORT 2 HD
+http://91.205.196.7:8000/play/a02w
+#EXTINF:-1 group-title="SMAYL (VPN)",МАТЧ! ПЛАНЕТА
+http://91.205.196.7:8000/play/a02u
+#EXTINF:-1 group-title="SMAYL (VPN)",МАТЧ! ФУТБОЛ 1 HD
+http://91.205.196.7:8000/play/a02z
+#EXTINF:-1 group-title="SMAYL (VPN)",МАТЧ! ФУТБОЛ 2 HD
+http://91.205.196.7:8000/play/a030
+#EXTINF:-1 group-title="SMAYL (VPN)",Матч Премьер
+http://91.205.196.7:8000/play/a03l
+#EXTINF:-1 group-title="SMAYL (VPN)",Viasat Sport
+http://91.205.196.7:8000/play/a02y
+
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Шоу Бенни Хилла
+https://rpn3.bozztv.com/dvrfl07/ushba62/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мистер Бин
+https://rpn3.bozztv.com/dvrfl07/ushba45/index.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Маша и медведь
+https://rpn3.bozztv.com/dvrfl07/ushba79/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мультфильмы
+https://rpn3.bozztv.com/dvrfl07/ushba80/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Танцы 1
+https://rpn3.bozztv.com/dvrfl07/ushba98/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Танцы 2
+https://rpn3.bozztv.com/dvrfl07/ushba97/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Танцы 3
+https://rpn3.bozztv.com/dvrfl07/ushba56/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Тик Ток
+https://rpn3.bozztv.com/dvrfl07/ushba61/index.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Gameplay трейлеры
+https://rpn3.bozztv.com/dvrfl07/ushba44/index.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Спорт
+https://rpn3.bozztv.com/dvrfl07/ushba46/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Овертайм
+https://rpn3.bozztv.com/dvrfl07/ushba55/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 1
+https://rpn3.bozztv.com/dvrfl07/ushba82/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 2
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 3
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 4
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-b/index.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 5
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 6
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 7
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 9
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 10
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 11
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 12
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 13
+https://rpn3.bozztv.com/dvrfl07/ushba64/index.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 14
+https://rpn3.bozztv.com/dvrfl07/ushba65/index.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision
+https://rpn3.bozztv.com/dvrfl07/ushba-rvision/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Motor
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmotor/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Кинопанорама
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Movies
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmovies/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Classic
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionclassic/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 1
+https://rpn3.bozztv.com/dvrfl07/ushba-t1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 2
+https://rpn3.bozztv.com/dvrfl07/ushba-t2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 3
+https://rpn3.bozztv.com/dvrfl07/ushba-t3/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 4
+https://rpn3.bozztv.com/dvrfl07/ushba-t4/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 6
+https://rpn3.bozztv.com/dvrfl07/ushba-monj/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 7
+https://rpn3.bozztv.com/dvrfl07/ushba-m3/index.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 8
+https://rpn3.bozztv.com/dvrfl07/ushba66/index.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 9
+https://rpn3.bozztv.com/dvrfl07/ushba-RogerWaters/index.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 10
+https://rpn3.bozztv.com/dvrfl07/ushba-t5/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 11
+https://rpn3.bozztv.com/dvrfl07/ushba-m2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Blues Music
+https://rpn3.bozztv.com/dvrfl07/ushba0/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Midnight Lust Music
+https://rpn3.bozztv.com/dvrfl07/ushba-midnightlustmusic/index.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Mafia
+https://rpn3.bozztv.com/dvrfl07/ushba-mafia/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Kpop Play TV
+https://rpn3.bozztv.com/dvrfl07/ushba-m4/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 1
+https://rpn3.bozztv.com/dvrfl07/ushba-t8/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 2
+https://rpn3.bozztv.com/dvrfl07/ushba-m6/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 3
+https://rpn3.bozztv.com/dvrfl07/ushba-m7/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 4
+https://rpn3.bozztv.com/dvrfl07/ushba-m8/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 5
+https://rpn3.bozztv.com/dvrfl07/ushba-m9/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 6
+https://rpn3.bozztv.com/dvrfl07/ushba-m1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Fashion TV
+https://rpn3.bozztv.com/dvrfl07/ushba93/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Ai Video
+https://rpn3.bozztv.com/dvrfl07/ushba-aivideo/index.m3u8
 
 
-
-
-
-
-#EXTINF:-1 group-title="Сириус",ПЕРВЫЙ КАНАЛ
-http://31.131.141.195:8000/play/1010/index.m3u8
-#EXTINF:-1 group-title="Сириус",Рен ТВ
-http://31.131.141.195:8000/play/2010/index.m3u8
-#EXTINF:-1 group-title="Сириус",Россия 1
-http://31.131.141.195:8000/play/1020/index.m3u8
-#EXTINF:-1 group-title="Сириус",НТВ
-http://31.131.141.195:8000/play/1040/index.m3u8
-#EXTINF:-1 group-title="Сириус",ТНТ
-http://31.131.141.195:8000/play/2090/index.m3u8
-#EXTINF:-1 group-title="Сириус",Россия К
-http://31.131.141.195:8000/play/1060/index.m3u8
-#EXTINF:-1 group-title="Сириус",РОССИЯ 24
-http://31.131.141.195:8000/play/1070/index.m3u8
-#EXTINF:-1 group-title="Сириус",Пятый канал
-http://31.131.141.195:8000/play/1050/index.m3u8
-#EXTINF:-1 group-title="Сириус",ОТР
-http://31.131.141.195:8000/play/1090/index.m3u8
-#EXTINF:-1 group-title="Сириус",ТВЦ
-http://31.131.141.195:8000/play/1100/index.m3u8
-#EXTINF:-1 group-title="Сириус",Спас
-http://31.131.141.195:8000/play/2020/index.m3u8
-#EXTINF:-1 group-title="Сириус",СТС
-http://31.131.141.195:8000/play/2030/index.m3u8
-#EXTINF:-1 group-title="Сириус",Пятница
-http://31.131.141.195:8000/play/2060/index.m3u8
-#EXTINF:-1 group-title="Сириус",Домашний
-http://31.131.141.195:8000/play/a001/index.m3u8
-#EXTINF:-1 group-title="Сириус",ТВ3
-http://31.131.141.195:8000/play/a002/index.m3u8
-#EXTINF:-1 group-title="Сириус",Мир
-http://31.131.141.195:8000/play/a003/index.m3u8
-#EXTINF:-1 group-title="Сириус",Оплот 2
-http://31.131.141.195:8000/play/a006/index.m3u8
-#EXTINF:-1 group-title="Сириус",Звезда
-http://31.131.141.195:8000/play/2070/index.m3u8
-#EXTINF:-1 group-title="Сириус",МузТВ
-http://31.131.141.195:8000/play/2100/index.m3u8
-#EXTINF:-1 group-title="Сириус",Карусель
-http://31.131.141.195:8000/play/1080/index.m3u8
-#EXTINF:-1 group-title="Сириус",Матч ТВ
-http://31.131.141.195:8000/play/1030/index.m3u8
-
-#EXTINF:-1 group-title="Internet42 LLC", Россия 24
-http://176.118.197.101/Rossiya24/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", ТНТ
-http://176.118.197.101/THT/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", НТВ
-http://176.118.197.101/NTV/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", ТНТ4
-http://176.118.197.101/TNT4/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Bollywood HD
-http://176.118.197.101/Bollywood_HD/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Cinema
-http://176.118.197.101/Cinema/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Еврокино
-http://176.118.197.101/Evrokino/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Иллюзион+
-http://176.118.197.101/Illuzion+/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Кинокомедия
-http://176.118.197.101/Kinokomediya/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Киномикс
-http://176.118.197.101/Kinomix/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", НСТ
-http://176.118.197.101/HCT/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Родное кино
-http://176.118.197.101/RodnoeKino/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Кинопоказ
-http://176.118.197.101/Kinopokaz/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Киносерия
-http://176.118.197.101/Kinoseria/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Любимое кино
-http://176.118.197.101/LubimoeKino/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Мир сериала
-http://176.118.197.101/MirSeriala/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", 2x2
-http://176.118.197.101/2x2/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", СТС
-http://176.118.197.101/CTC/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Че
-http://176.118.197.101/Che/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Ностальгия
-http://176.118.197.101/Nostalgiya/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", РБК
-http://176.118.197.101/RBK/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Ретро
-http://176.118.197.101/Retro/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Театр
-http://176.118.197.101/Teatr/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Телекафе
-http://176.118.197.101/Telekafe/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", 1HD
-http://176.118.197.101/1HD/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", Cartoon Network
-http://176.118.197.101/Cartoon_Network/index.m3u8
-#EXTINF:-1 group-title="Internet42 LLC", KHL
-http://176.118.197.101/KHL/index.m3u8
-
-
+#EXTINF:-1 group-title="Datacamp Limited",ТНТ HD
+http://185.76.10.53:8080/srv5/tnt_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",ТНТ4 HD
+http://185.76.10.53:8080/srv5/tnt4_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",НТВ HD
+http://185.76.10.53:8080/srv5/ntv_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",НТВ Хит
+http://185.76.10.53:8080/srv5/ntv_hit/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",Рен ТВ HD
+http://185.76.10.53:8080/srv5/ren_tv_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited", Блокбастер HD
+http://185.76.10.53:8080/srv5/blokbaster_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",Дом кино премиум 
+http://185.76.10.53:8080/srv5/dom_kino_premium/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",Мужское кино
+http://185.76.10.53:8080/srv5/interesnoetv/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",Kinojam 2
+http://185.76.10.53:8080/srv5/kinojam2/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",magic disney
+http://185.76.10.53:8080/srv5/magic_disney/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",magic vhs
+http://185.76.10.53:8080/srv5/magic_vhs/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited", Мосфильм. Золотая коллекция
+http://185.76.10.53:8080/srv5/mosfilm/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",Кинопоказ HD
+http://185.76.10.53:8080/srv5/nash_kinopokaz_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited", Победа
+http://185.76.10.53:8080/srv5/pobeda/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited", Русский роман
+http://185.76.10.53:8080/srv5/rus_roman_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",Star cinema
+http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",СТС HD
+http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",СТС Love
+http://185.76.10.53:8080/srv5/sts_love/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited", Суббота
+http://185.76.10.53:8080/srv5/super/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",Советская Киноклассика
+http://185.76.10.53:8080/srv5/teledom/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",ТВ-3 HD
+http://185.76.10.53:8080/srv5/tv3_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Datacamp Limited",VIP Serial HD
+http://185.76.10.53:8080/srv5/vip_serial_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471

@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 group-title="Виктория (VPN 🇷🇺)", Первый канал 
 http://95.47.155.244:8001/play/a001
-#EXTINF:-1 group-title="Виктория (VPN 🇷🇺)", Россия 
+#EXTINF:-1 group-title="Виктория (VPN 🇷🇺)", Россия 1
 http://95.47.155.244:8001/play/a002
 #EXTINF:-1 group-title="Виктория (VPN 🇷🇺)", Россия К
 http://95.47.155.244:8001/play/a006
@@ -48,7 +48,7 @@ http://95.47.155.244:8001/play/a003
 
 #EXTINF:-1 ,Первый канал
 http://5.188.221.43:8080/play/ort
-#EXTINF:-1 ,Россия
+#EXTINF:-1 ,Россия 1
 http://5.188.221.43:8080/play/rossiya_1
 #EXTINF:-1 ,Матч!
 http://5.188.221.43:8080/play/match
