@@ -1,4 +1,53 @@
 ﻿#EXTM3U  m3uautoload=1  audio-track="rus" url-tvg="http://fork.iptvsmotri.su/epg/iptvx/epg_lite.xml.gz,http://www.teleguide.info/download/new3/jtv.zip,http://iptvx.one/epg/epg_lite.xml.gz" refresh="86400"
+#EXTINF:-1,Первый канал +4
+http://31.131.141.195:8000/play/1010/index.m3u8
+#EXTINF:-1,Россия 1 +4
+http://31.131.141.195:8000/play/1020/index.m3u8
+#EXTINF:-1,Матч!
+http://31.131.141.195:8000/play/1030/index.m3u8
+#EXTINF:-1,НТВ +4
+http://31.131.141.195:8000/play/1040/index.m3u8
+#EXTINF:-1,Пятый канал +4
+http://31.131.141.195:8000/play/1050/index.m3u8
+#EXTINF:-1,Россия К +4
+http://31.131.141.195:8000/play/1060/index.m3u8
+#EXTINF:-1,Россия 24 +4
+http://31.131.141.195:8000/play/1070/index.m3u8
+#EXTINF:-1,Карусель +4
+http://31.131.141.195:8000/play/1080/index.m3u8
+#EXTINF:-1,ОТР +4
+http://31.131.141.195:8000/play/1090/index.m3u8
+#EXTINF:-1,ТВ Центр +4
+http://31.131.141.195:8000/play/1100/index.m3u8
+#EXTINF:-1,Вести ФМ +4
+http://31.131.141.195:8000/play/1110/index.m3u8
+#EXTINF:-1,Маяк +4
+http://31.131.141.195:8000/play/1120/index.m3u8
+#EXTINF:-1,Радио России
+http://31.131.141.195:8000/play/1130/index.m3u8
+#EXTINF:-1,Рен ТВ +4
+http://31.131.141.195:8000/play/2010/index.m3u8
+#EXTINF:-1,Спас +4
+http://31.131.141.195:8000/play/2020/index.m3u8
+#EXTINF:-1,СТС +4
+http://31.131.141.195:8000/play/2030/index.m3u8
+#EXTINF:-1,Домашний +4
+http://31.131.141.195:8000/play/a001/index.m3u8
+#EXTINF:-1,ТВ3 +4
+http://31.131.141.195:8000/play/a002/index.m3u8
+#EXTINF:-1,Пятница +4
+http://31.131.141.195:8000/play/2060/index.m3u8
+#EXTINF:-1,Звезда +4
+http://31.131.141.195:8000/play/2070/index.m3u8
+#EXTINF:-1,Мир +4
+http://31.131.141.195:8000/play/a003/index.m3u8
+#EXTINF:-1,ТНТ +4
+http://31.131.141.195:8000/play/2090/index.m3u8
+#EXTINF:-1,МУЗ ТВ
+http://31.131.141.195:8000/play/2100/index.m3u8
+#EXTINF:-1,Сфера
+http://31.131.141.195:8000/play/a006/index.m3u8
+
 #EXTINF:-1,НТВ
 https://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
 #EXTINF:-1,НТВ HD
