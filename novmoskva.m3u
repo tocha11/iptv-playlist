@@ -109,510 +109,130 @@ http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1 group-title="Vivacom BG",СТС Kids
 http://213.91.179.28:8000/play/a07g
 
-#EXTINF:-1 group-title="217.113",100_Точка РФ
+#EXTINF:-1 group-title="217.113",Точка РФ
 http://217.113.25.19:6333/play/a00x/index.m3u8
-#EXTINF:-1 group-title="217.113",101_Дорама
+#EXTINF:-1 group-title="217.113",Дорама
 http://217.113.25.19:6333/play/a01k/index.m3u8
-#EXTINF:-1 group-title="217.113",103_Русский Иллюзион
+#EXTINF:-1 group-title="217.113",Русский Иллюзион
 http://217.113.25.19:6333/play/a01o/index.m3u8
-#EXTINF:-1 group-title="217.113",106_Родное кино
+#EXTINF:-1 group-title="217.113",Родное кино
 http://217.113.25.19:6333/play/a01y/index.m3u8
-#EXTINF:-1 group-title="217.113",110_Комедия
+#EXTINF:-1 group-title="217.113",Комедия
 http://217.113.25.19:6333/play/a01a/index.m3u8
-#EXTINF:-1 group-title="217.113",111_ЕвроКино
+#EXTINF:-1 group-title="217.113",ЕвроКино
 http://217.113.25.19:6333/play/a03o/index.m3u8
-#EXTINF:-1 group-title="217.113",119_Дом Кино Премиум HD
+#EXTINF:-1 group-title="217.113",Дом Кино Премиум HD
 http://217.113.25.19:6333/play/a013/index.m3u8
-#EXTINF:-1 group-title="217.113",120_Кинопремьера HD
+#EXTINF:-1 group-title="217.113",Кинопремьера HD
 http://217.113.25.19:6333/play/a012/index.m3u8
-#EXTINF:-1 group-title="217.113",123_TV 1000 Comedy HD
+#EXTINF:-1 group-title="217.113",TV 1000 Comedy HD
 http://217.113.25.19:6333/play/a00h/index.m3u8
-#EXTINF:-1 group-title="217.113",124_TV 1000 Megahit HD
+#EXTINF:-1 group-title="217.113",TV 1000 Megahit HD
 http://217.113.25.19:6333/play/a00j/index.m3u8
-#EXTINF:-1 group-title="217.113",125_TV 1000 Premiere HD
+#EXTINF:-1 group-title="217.113",TV 1000 Premiere HD
 http://217.113.25.19:6333/play/a00i/index.m3u8
-#EXTINF:-1 group-title="217.113",131_Глазами туриста HD
+#EXTINF:-1 group-title="217.113",Глазами туриста HD
 http://217.113.25.19:6333/play/a03y/index.m3u8
-#EXTINF:-1 group-title="217.113",133_Fox
+#EXTINF:-1 group-title="217.113",Fox
 http://217.113.25.19:6333/play/a03m/index.m3u8
-#EXTINF:-1 group-title="217.113",140_Радость моя
+#EXTINF:-1 group-title="217.113",Радость моя
 http://217.113.25.19:6333/play/a00b/index.m3u8
-#EXTINF:-1 group-title="217.113",141_Мульт
+#EXTINF:-1 group-title="217.113",Мульт
 http://217.113.25.19:6333/play/a00o/index.m3u8
-#EXTINF:-1 group-title="217.113",142_Мультиландия
+#EXTINF:-1 group-title="217.113",Мультиландия
 http://217.113.25.19:6333/play/a00q/index.m3u8
-#EXTINF:-1 group-title="217.113",154_Европа Плюс ТВ
+#EXTINF:-1 group-title="217.113",Европа Плюс ТВ
 http://217.113.25.19:6333/play/a01q/index.m3u8
-#EXTINF:-1 group-title="217.113",156_BRIDGE DELUXE HD
+#EXTINF:-1 group-title="217.113",BRIDGE DELUXE HD
 http://217.113.25.19:6333/play/a010/index.m3u8
-#EXTINF:-1 group-title="217.113",158_Bridge TV
+#EXTINF:-1 group-title="217.113",Bridge TV
 http://217.113.25.19:6333/play/a01u/index.m3u8
-#EXTINF:-1 group-title="217.113",159_Мультимузыка
+#EXTINF:-1 group-title="217.113",Мультимузыка
 http://217.113.25.19:6333/play/a02l/index.m3u8
-#EXTINF:-1 group-title="217.113",15_Արարատ ՏՎ
-http://217.113.25.19:6333/play/a02p/index.m3u8
-#EXTINF:-1 group-title="217.113",160_Mezzo
+#EXTINF:-1 group-title="217.113",Mezzo
 http://217.113.25.19:6333/play/a01p/index.m3u8
-#EXTINF:-1 group-title="217.113",165_ABTO 24
+#EXTINF:-1 group-title="217.113",ABTO 24
 http://217.113.25.19:6333/play/a018/index.m3u8
-#EXTINF:-1 group-title="217.113",166_КХЛ HD
+#EXTINF:-1 group-title="217.113",КХЛ HD
 http://217.113.25.19:6333/play/a00e/index.m3u8
-#EXTINF:-1 group-title="217.113",167_Бокс ТВ
+#EXTINF:-1 group-title="217.113",Бокс ТВ
 http://217.113.25.19:6333/play/a03h/index.m3u8
-#EXTINF:-1 group-title="217.113",171_Матч! Футбол 1
+#EXTINF:-1 group-title="217.113",Матч! Футбол 1
 http://217.113.25.19:6333/play/a037/index.m3u8
-#EXTINF:-1 group-title="217.113",172_Матч! Футбол 2
+#EXTINF:-1 group-title="217.113",Матч! Футбол 2
 http://217.113.25.19:6333/play/a039/index.m3u8
-#EXTINF:-1 group-title="217.113",173_Матч! Футбол 3
+#EXTINF:-1 group-title="217.113",Матч! Футбол 3
 http://217.113.25.19:6333/play/a03a/index.m3u8
-#EXTINF:-1 group-title="217.113",176_Sky sport tennis
+#EXTINF:-1 group-title="217.113",Sky sport tennis
 http://217.113.25.19:6333/play/a007/index.m3u8
-#EXTINF:-1 group-title="217.113",17_Ֆորտունա
-http://217.113.25.19:6333/play/a02w/index.m3u8
-#EXTINF:-1 group-title="217.113",184_Euronews RU
+#EXTINF:-1 group-title="217.113",Euronews RU
 http://217.113.25.19:6333/play/a03z/index.m3u8
-#EXTINF:-1 group-title="217.113",187_Viju Explore
+#EXTINF:-1 group-title="217.113",Viju Explore
 http://217.113.25.19:6333/play/a00w/index.m3u8
-#EXTINF:-1 group-title="217.113",18_Կոտայք ՏՎ
-http://217.113.25.19:6333/play/a02r/index.m3u8
-#EXTINF:-1 group-title="217.113",197_Food Network
+#EXTINF:-1 group-title="217.113",Food Network
 http://217.113.25.19:6333/play/a015/index.m3u8
-#EXTINF:-1 group-title="217.113",19_Տավուշ ՏՎ
-http://217.113.25.19:6333/play/a02s/index.m3u8
-#EXTINF:-1 group-title="217.113",200_ITC
+#EXTINF:-1 group-title="217.113",ITC
 http://217.113.25.19:6333/play/a02h/index.m3u8
-#EXTINF:-1 group-title="217.113",202_A1
+#EXTINF:-1 group-title="217.113",A1
 http://217.113.25.19:6333/play/a034/index.m3u8
-#EXTINF:-1 group-title="217.113",203_A2
+#EXTINF:-1 group-title="217.113",A2
 http://217.113.25.19:6333/play/a01m/index.m3u8
-#EXTINF:-1 group-title="217.113",204_Comedy
+#EXTINF:-1 group-title="217.113",Comedy
 http://217.113.25.19:6333/play/a040/index.m3u8
-#EXTINF:-1 group-title="217.113",20_Լոռի ՏՎ
-http://217.113.25.19:6333/play/a02u/index.m3u8
-#EXTINF:-1 group-title="217.113",21_Դելտա ՏՎ
-http://217.113.25.19:6333/play/a02v/index.m3u8
-#EXTINF:-1 group-title="217.113",22_Սյունիք ՏՎ
-http://217.113.25.19:6333/play/a02t/index.m3u8
-#EXTINF:-1 group-title="217.113",23_Գեղամա ՏՎ
-http://217.113.25.19:6333/play/a02o/index.m3u8
-#EXTINF:-1 group-title="217.113",27_Նոյյան Տապան
-http://217.113.25.19:6333/play/a02c/index.m3u8
-#EXTINF:-1 group-title="217.113",28_ԱՐՄԱ
-http://217.113.25.19:6333/play/a02j/index.m3u8
-#EXTINF:-1 group-title="217.113",29_Ani
-http://217.113.25.19:6333/play/a03g/index.m3u8
-#EXTINF:-1 group-title="217.113",40_Շանթ "Գյումրի"
-http://217.113.25.19:6333/play/a02e/index.m3u8
-#EXTINF:-1 group-title="217.113",41_Շանթ Premium HD
-http://217.113.25.19:6333/play/a03t/index.m3u8
-#EXTINF:-1 group-title="217.113",42_Շանթ Սերիալ HD
-http://217.113.25.19:6333/play/a03u/index.m3u8
-#EXTINF:-1 group-title="217.113",43_ArmToon TV
-http://217.113.25.19:6333/play/a02g/index.m3u8
-#EXTINF:-1 group-title="217.113",44_Տունտունիկ
-http://217.113.25.19:6333/play/a001/index.m3u8
-#EXTINF:-1 group-title="217.113",45_Индия  TV
+#EXTINF:-1 group-title="217.113",Индия  TV
 http://217.113.25.19:6333/play/a02i/index.m3u8
-#EXTINF:-1 group-title="217.113",49_Baby Time
+#EXTINF:-1 group-title="217.113",Baby Time
 http://217.113.25.19:6333/play/a04a/index.m3u8
-#EXTINF:-1 group-title="217.113",49_НТВ
+#EXTINF:-1 group-title="217.113",НТВ
 http://217.113.25.19:6333/play/a045/index.m3u8
-#EXTINF:-1 group-title="217.113",50_НТВ Мир
+#EXTINF:-1 group-title="217.113",НТВ Мир
 http://217.113.25.19:6333/play/a03p/index.m3u8
-#EXTINF:-1 group-title="217.113",51_НТВ Право
+#EXTINF:-1 group-title="217.113",НТВ Право
 http://217.113.25.19:6333/play/a03n/index.m3u8
-#EXTINF:-1 group-title="217.113",52_НТВ Стиль
+#EXTINF:-1 group-title="217.113",НТВ Стиль
 http://217.113.25.19:6333/play/a02k/index.m3u8
-#EXTINF:-1 group-title="217.113",53_Звезда
+#EXTINF:-1 group-title="217.113",Звезда
 http://217.113.25.19:6333/play/a046/index.m3u8
-#EXTINF:-1 group-title="217.113",54_Бокс ТВ
+#EXTINF:-1 group-title="217.113",Бокс ТВ
 http://217.113.25.19:6333/play/a00t/index.m3u8
-#EXTINF:-1 group-title="217.113",57_МИР 24
+#EXTINF:-1 group-title="217.113",МИР 24
 http://217.113.25.19:6333/play/a023/index.m3u8
-#EXTINF:-1 group-title="217.113",66_8 канал
+#EXTINF:-1 group-title="217.113",8 канал
 http://217.113.25.19:6333/play/a017/index.m3u8
-#EXTINF:-1 group-title="217.113",73_История
+#EXTINF:-1 group-title="217.113",История
 http://217.113.25.19:6333/play/a01j/index.m3u8
-#EXTINF:-1 group-title="217.113",74_Бобёр
+#EXTINF:-1 group-title="217.113",Бобёр
 http://217.113.25.19:6333/play/a022/index.m3u8
-#EXTINF:-1 group-title="217.113",77_Ностальгия
+#EXTINF:-1 group-title="217.113",Ностальгия
 http://217.113.25.19:6333/play/a027/index.m3u8
-#EXTINF:-1 group-title="217.113",78_РБК
+#EXTINF:-1 group-title="217.113",РБК
 http://217.113.25.19:6333/play/a00k/index.m3u8
-#EXTINF:-1 group-title="217.113",79_Техно 24
+#EXTINF:-1 group-title="217.113",Техно 24
 http://217.113.25.19:6333/play/a01b/index.m3u8
-#EXTINF:-1 group-title="217.113",80_Сарафан
+#EXTINF:-1 group-title="217.113",Сарафан
 http://217.113.25.19:6333/play/a03c/index.m3u8
-#EXTINF:-1 group-title="217.113",81_Дикая Рыбалка HD
+#EXTINF:-1 group-title="217.113",Дикая Рыбалка HD
 http://217.113.25.19:6333/play/a03w/index.m3u8
-#EXTINF:-1 group-title="217.113",82_Дикая Охота HD
+#EXTINF:-1 group-title="217.113",Дикая Охота HD
 http://217.113.25.19:6333/play/a03x/index.m3u8
-#EXTINF:-1 group-title="217.113",84_Домашние Животные
+#EXTINF:-1 group-title="217.113",Домашние Животные
 http://217.113.25.19:6333/play/a01c/index.m3u8
-#EXTINF:-1 group-title="217.113",86_Наука 2.0
+#EXTINF:-1 group-title="217.113",Наука 2.0
 http://217.113.25.19:6333/play/a01f/index.m3u8
-#EXTINF:-1 group-title="217.113",88_Моя Планета
+#EXTINF:-1 group-title="217.113",Моя Планета
 http://217.113.25.19:6333/play/a01g/index.m3u8
-#EXTINF:-1 group-title="217.113",89_Russia Today
+#EXTINF:-1 group-title="217.113",Russia Today
 http://217.113.25.19:6333/play/a020/index.m3u8
-#EXTINF:-1 group-title="217.113",90_Точка отрыва
+#EXTINF:-1 group-title="217.113",Точка отрыва
 http://217.113.25.19:6333/play/a01w/index.m3u8
-#EXTINF:-1 group-title="217.113",92_Мама
+#EXTINF:-1 group-title="217.113",Мама
 http://217.113.25.19:6333/play/a01d/index.m3u8
-#EXTINF:-1 group-title="217.113",98_Иллюзион+
+#EXTINF:-1 group-title="217.113",Иллюзион+
 http://217.113.25.19:6333/play/a01t/index.m3u8
-#EXTINF:-1 group-title="217.113",_Edu
+#EXTINF:-1 group-title="217.113",Edu
 http://217.113.25.19:6333/play/a02d/index.m3u8
-#EXTINF:-1 group-title="217.113",_Extreme Sports
+#EXTINF:-1 group-title="217.113",Extreme Sports
 http://217.113.25.19:6333/play/a019/index.m3u8
-
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="pervy" ,ПЕРВЫЙ КАНАЛ
-http://line.krishkaz.com:80/peterwanke/5F92DC/38225
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="pervy" ,ПЕРВЫЙ КАНАЛ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/73244
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="rossia1" ,РОССИЯ 1
-http://line.krishkaz.com:80/peterwanke/5F92DC/38226
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="rossia1" ,РОССИЯ 1 HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478580
-#EXTINF:-1  group-title="КРЫШКА ТВ" ,РОССИЯ РТР
-http://line.krishkaz.com:80/peterwanke/5F92DC/38196
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="rossia-24" ,РОССИЯ 24
-http://line.krishkaz.com:80/peterwanke/5F92DC/98665
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="kultura" ,РОССИЯ К
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478581
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="5kanal-ru" ,5 КАНАЛ
-http://line.krishkaz.com:80/peterwanke/5F92DC/569663
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tvcentr" ,ТВЦ
-http://line.krishkaz.com:80/peterwanke/5F92DC/295388
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tvcentr" ,ТВЦ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478592
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="mir" ,МИР HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478589
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="mir-24" ,МИР 24 HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478590
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="otr" ,ОТР HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478596
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="rentv" ,РЕН ТВ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/61665
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tnt" ,ТНТ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38222
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tnt4" ,ТНТ4
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478582
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tv3-ru" ,ТВ3
-http://line.krishkaz.com:80/peterwanke/5F92DC/38221
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="sts-love" ,СТС LOVE
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478586
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="sts-int" ,СТС INTERNATIONAL
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478587
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="perec-int" ,ПЕРЕЦ INTERNATIONAL
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478584
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="che" ,ЧЕ!
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478583
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="piatnica" ,ПЯТНИЦА! HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478591
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="yu" ,Ю
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478499
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="moskva-24" ,МОСКВА 24
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478593
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="360-podmoskovie" ,360.RU HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478594
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="stv-by" ,СТВ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/735409
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="ege-tv" ,ЕГЭ ТВ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478622
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="match-tv" ,МАТЧ! HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38223
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="jimjam" ,JIM JAM
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478508
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="vremia" ,ВРЕМЯ
-http://line.krishkaz.com:80/peterwanke/5F92DC/295393
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="curiosity-stream" ,Curiosity Stream HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478588
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="8kanal-ru" ,8 КАНАЛ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478595
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="hd-life" ,Точка.РФ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478599
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="id-xtra-ru" ,ID XTRA HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478600
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="viasat-explore" ,VIASAT EXPLORE
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478601
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="eureka-hd" ,Первый Космический HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478602
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="travel-adventure" ,TRAVEL+ ADVENTURE
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478603
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="prikluchenia-hd" ,ПРИКЛЮЧЕНИЯ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478604
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="teleputeshestvia" ,ТЕЛЕПУТЕШЕСТВИЯ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478605
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="eda-hd" ,ЕДА HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478606
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="kuxnia-tv" ,Кухня HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478607
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="zhivi" ,Живи!
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478609
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="kto-est-kto" ,КТО ЕСТЬ КТО
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478610
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="voprosy-i-otvety" ,ВОПРОСЫ И ОТВЕТЫ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478611
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="oruzhie"  tvg-logo="http://s1.hostingkartinok.com/uploads/images/2022/03/1d97b0e8800ae1e840fae7b3fa1c3be1.png" ,ОРУЖИЕ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478612
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="da-vinci" ,DA VINCI
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478613
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="doktor" ,Доктор
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478614
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="nano-hd" ,NANO HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478615
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="mama" ,МАМА
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478616
-#EXTINF:-1  group-title="КРЫШКА ТВ" ,ТБВ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478617
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="english-class" ,English Class HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478618
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="soyuz" ,СОЮЗ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478619
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="usadba" ,УСАДЬБА
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478620
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="retro-tv" ,РЕТРО
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478621
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="drive" ,ДРАЙВ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478623
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tochka-tv" ,Точка ТВ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478624
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tvmchannel" ,TVM CHANNEL
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478626
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="360-podmoskovie" ,360.RU
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478627
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="rt-news" ,RT ENGLISH
-http://line.krishkaz.com:80/peterwanke/5F92DC/38203
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="rbk" ,РБК HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/295389
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="euronews" ,ЕВРОНОВОСТИ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478558
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="nhk-world" ,NHK WORLD HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478562
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="belarus24" ,БЕЛАРУСЬ 24
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478563
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="rtvi" ,RTVI
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478564
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="uspex" ,УСПЕХ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478565
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="match-arena" ,МАТЧ! АРЕНА HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38193
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="match-premier" ,MАТЧ! ПРЕМЬЕР HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/468168
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="match-igra" ,МАТЧ! ИГРА HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478570
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="match-nash-sport" ,МАТЧ! СТРАНА
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478571
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="match-boets" ,МАТЧ! БОЕЦ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478578
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="match-premier" ,МАТЧ! ПРЕМЬЕР HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478572
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="match-football1" ,МАТЧ! ФУТБОЛ 1 HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38191
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="match-football2" ,МАТЧ! ФУТБОЛ 2 HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38190
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="match-football3" ,МАТЧ! ФУТБОЛ 3 HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38189
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="eurosport1" ,EUROSPORT 1 HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38187
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="eurosport2" ,EUROSPORT 2 HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38186
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="viasat-sport" ,VIASAT SPORT HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478573
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="extreme-sports-ru" ,EXTREME SPORTS
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478574
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="avto-plus" ,AВТО ПЛЮС HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478577
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tlc" ,TLC HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38170
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="fashion-tv" ,FASHION TV HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478503
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="foxlife" ,FOX LIFE HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38174
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="fox" ,FOX HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38175
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="kvn-tv" ,КВН ТВ
-http://line.krishkaz.com:80/peterwanke/5F92DC/38195
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="kxl" ,KHL
-http://line.krishkaz.com:80/peterwanke/5F92DC/98669
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="home-4k" ,Home HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/98678
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="box-tv" ,БОКС TB
-http://line.krishkaz.com:80/peterwanke/5F92DC/295395
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="sarafan" ,САРАФАН
-http://line.krishkaz.com:80/peterwanke/5F92DC/295396
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="telekafe" ,ТЕЛЕКАФЕ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478501
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="world-fashion-channel" ,World Fashion Channel HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478502
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="zdorovoe-tv" ,ЗДОРОВОЕ ТВ
-http://line.krishkaz.com:80/peterwanke/5F92DC/295410
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="nickelodeon-ru" ,NICKELODEON HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38171
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="ginger-hd" ,КАПИТАН ФАНТАСТИКА HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478516
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="detsky-mir" ,Детский Мир
-http://line.krishkaz.com:80/peterwanke/5F92DC/98674
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="solnce" ,СОЛНЦЕ
-http://line.krishkaz.com:80/peterwanke/5F92DC/787678
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="karusel" ,КАРУСЕЛЬ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478505
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tiji" ,TIJI
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478506
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="gulli-girl" ,Gulli Girl
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478507
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="cartoon-network" ,CARTOON NETWORK
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478509
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="detsky" ,Детский HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478510
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="2na2" ,2X2
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478511
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="multimania" ,МУЛЬТИЛАНДИЯ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478512
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="mult" ,МУЛЬТ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478513
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="radost-moya" ,РАДОСТЬ МОЯ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478514
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="boomerang" ,Cartoonito
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478515
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="kino-tv" ,КИНО ТВ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478525
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="sony-turbo" ,.black
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478542
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="sony-scifi" ,.sci-fi
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478541
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="sony-tv" ,.red HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478540
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="indiyskoe-kino" ,ИНДИЙСКОЕ КИНО
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478539
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="nst" ,НСТ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478537
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tvxxi" ,ТВ 21
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478536
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="illuzion-plus" ,ИЛЛЮЗИОН+ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478535
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="evrokino" ,ЕВРОКИНО HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478534
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="nashehd" ,НАШЕ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478533
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="ostrosiuzhetnoe-hd" ,ОСТРОСЮЖЕТНОЕ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478531
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="komedijnoe-hd" ,КОМЕДИЙНОЕ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478530
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="russkaya-komedia" ,КОМЕДИЯ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478526
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="amedia1" ,AMEDIA 1 HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38208
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="amedia2" ,AMEDIA 2
-http://line.krishkaz.com:80/peterwanke/5F92DC/38207
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="amedia-hit" ,AMEDIA HIT HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38206
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="amedia-premium" ,AMEDIA PREMIUM HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38205
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tv1000" ,TV 1000 HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38200
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tv1000-action" ,TV1000 Action HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/98682
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tv1000-russkoe-kino" ,TV1000 РУССКОЕ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/98681
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="tv1000-russkoe-kino" ,TV1000 РУССКОЕ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478518
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="pobeda" ,ПОБЕДА
-http://line.krishkaz.com:80/peterwanke/5F92DC/38199
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="russky-ekstrim" ,Русский Экстрим HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/98660
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="russky-roman" ,РУССКИЙ РОМАН HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/98661
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="russky-illuzion" ,РУССКИЙ ИЛЛЮЗИОН HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/98662
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="russky-detektiv" ,РУССКИЙ ДЕТЕКТИВ
-http://line.krishkaz.com:80/peterwanke/5F92DC/98663
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="russky-bestseller" ,РУССКИЙ БЕСТСЕЛЛЕР
-http://line.krishkaz.com:80/peterwanke/5F92DC/98664
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="arsenaltv" ,АРСЕНАЛ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/98667
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="evrokino" ,EВРОКИНО
-http://line.krishkaz.com:80/peterwanke/5F92DC/98671
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="domkino-premium" ,ДОМ КИНО ПРЕМИУМ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/98672
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="domkino" ,ДОМ КИНО
-http://line.krishkaz.com:80/peterwanke/5F92DC/98673
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="kinoseria" ,КИНОСЕРИЯ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38209
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="kinoseria" ,КИНОСЕРИЯ
-http://line.krishkaz.com:80/peterwanke/5F92DC/38217
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="nashe-novoe-kino" ,НАШЕ НОВОЕ КИНО
-http://line.krishkaz.com:80/peterwanke/5F92DC/98666
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="kinoxit" ,КИНОХИТ
-http://line.krishkaz.com:80/peterwanke/5F92DC/98670
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="kinomiks" ,КИНОМИКС
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478520
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="kinosvidanie" ,КИНОСВИДАНИЕ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478521
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="kinokomedia" ,КИНОКОМЕДИЯ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478522
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="muzhskoe-kino" ,МУЖСКОЕ КИНО HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478523
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="kinosemiya" ,КИНОСЕМЬЯ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478524
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="la-minor" ,Live Музыка
-http://line.krishkaz.com:80/peterwanke/5F92DC/38204
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="muzyka-pervogo" ,МУЗЫКА ПЕРВОГО
-http://line.krishkaz.com:80/peterwanke/5F92DC/98668
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="mezzo" ,MEZZO
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478549
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="1hd" ,1HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478551
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="shanson-tv" ,ШАНСОН ТВ
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478555
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="bridge-tv-dance" ,Bridge Hits
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478556
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="nat-geo-wild" ,NAT GEO WILD HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38176
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="moya-planeta" ,МОЯ ПЛАНЕТА HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478568
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="viasat-history" ,VIASAT HISTORY
-http://line.krishkaz.com:80/peterwanke/5F92DC/38173
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="viasat-nature" ,VIASAT NATURE HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38179
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="animal-planet-eu" ,ANIMAL PLANET HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/38177
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="travel-channel" ,Travel Channel HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/295394
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="history-ru" ,HISTORY HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/295407
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="zhivaya-priroda" ,Живая Природа HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/295391
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="zhivaya-planeta" ,ЖИВАЯ ПЛАНЕТА
-http://line.krishkaz.com:80/peterwanke/5F92DC/295392
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="sovsek" ,TOP Secret
-http://line.krishkaz.com:80/peterwanke/5F92DC/295397
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="oxota-i-rybalka" ,ОХОТА И РЫБАЛКА
-http://line.krishkaz.com:80/peterwanke/5F92DC/295399
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="oxotnik-i-rybolov-hd" ,ОХОТНИК И РЫБОЛОВ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/295400
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="dikaya-rybalka-hd" ,Дикая рыбалка HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/295402
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="ocean-tv" ,OCEAN HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/295403
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="nostalgia" ,НОСТАЛЬГИЯ
-http://line.krishkaz.com:80/peterwanke/5F92DC/295404
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="nauka-20" ,НАУКА 2.0
-http://line.krishkaz.com:80/peterwanke/5F92DC/295405
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="istoria" ,ИСТОРИЯ
-http://line.krishkaz.com:80/peterwanke/5F92DC/295406
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="glazami-turista" ,ГЛАЗАМИ ТУРИСТА HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/295408
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="365-dnej" ,365 ДНЕЙ
-http://line.krishkaz.com:80/peterwanke/5F92DC/295409
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="v-mire-zhivotnyx-hd" ,В МИРЕ ЖИВОТНЫХ HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478566
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="domashnie-zhivotnye" ,Домашние Животные
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478567
-#EXTINF:-1  group-title="КРЫШКА ТВ"  tvg-id="8kanal-by" ,ВосьМой HD
-http://line.krishkaz.com:80/peterwanke/5F92DC/735391
-
 
 #EXTINF:-1 tvg-id="Antenna2000s.ru" tvg-name="ANTENNA Кино 2000-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" group-title="ANTENNA (VPN)",ANTENNA Кино 2000-х
 https://live.antenna-tv.com/2000s/index.m3u8
